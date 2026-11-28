@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-29",
+  "note": "오늘은 새 릴리스보다 GitHub Trending 급상승 저장소 위주. 발행일을 확인할 수 없는 저장소는 트렌딩에 오른 날짜를 published로 썼다.",
+  "items": [
+    {
+      "title": "app-store-compliance: 앱스토어·구글플레이 심사 거절 패턴 128개를 에이전트가 사전 점검",
+      "category": "skills",
+      "score": 82,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 일간 +907 · 스타 8.5k",
+      "summary": ["앱스토어·구글플레이 심사 거절을 피하기 위한 오픈 플레이북이자 제출 전 점검 가드다.", "거절 패턴 128개, 개인정보 매니페스트·Data safety 점검, 추적 중인 마감일 117개와 AI 코딩 에이전트용 스킬이 들어 있다.", "git과 bash가 필요하고, Claude Code 외 도구는 python3도 필요하다."],
+      "why": "웹앱·모바일 앱을 내놓을 때 심사 반려로 시간을 날리는 일을 미리 줄여준다.",
+      "howto": "git clone https://github.com/mjmirza/app-store-compliance ~/repositories/app-store-compliance 후 bash ~/repositories/app-store-compliance/scripts/install.sh --tool all",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "source": "GitHub"
+    },
+    {
+      "title": "ffmpeg-skill: Claude Code·Codex가 FFmpeg로 영상을 편집하게 하는 도구 42개와 MCP 서버",
+      "category": "skills",
+      "score": 85,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 주간 +3,169 · 스타 12.3k",
+      "summary": ["코딩 에이전트용 로컬 영상 편집 도구 모음으로, FFmpeg 도구 42개를 기계가 읽는 규약과 MCP 서버로 제공한다.", "Claude Code, Cursor, Codex를 지원한다.", "README 본문은 41개로 적혀 있어 도구 개수 표기가 어긋난다."],
+      "why": "영상학과 작업에서 컷 편집·변환·자막 같은 반복 작업을 말로 시킬 수 있다.",
+      "howto": "npx ffmpeg-skill (Claude Code용 설치). 감지된 모든 에이전트에 설치하고 FFmpeg도 없으면 깔려면 npx ffmpeg-skill setup",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "source": "GitHub"
+    },
+    {
+      "title": "obsidian-skills: 에이전트에게 Obsidian·Markdown·JSON Canvas 작업을 가르치는 스킬",
+      "category": "skills",
+      "score": 66,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 주간 +950 · 스타 54.6k",
+      "summary": ["Obsidian 공식 계정이 낸 스킬 모음으로 Markdown, Bases, JSON Canvas 같은 열린 포맷을 에이전트가 다루게 한다.", "Claude Code 플러그인 마켓플레이스 방식과 npx skills 방식 둘 다 지원한다.", "Obsidian을 쓰지 않으면 쓸 일이 없다."],
+      "why": "작업 노트·기획 문서를 Obsidian으로 관리한다면 에이전트가 직접 정리·작성하게 할 수 있다.",
+      "howto": "claude plugin marketplace add obsidianmd/obsidian-skills 후 claude plugin install obsidian@obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "AutoClip: 긴 영상을 자막 붙은 쇼츠로 잘라주는 로컬 AI 도구, MCP 서버 포함",
+      "category": "creative",
+      "score": 80,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 일간 +517 · 스타 18.1k",
+      "summary": ["팟캐스트·인터뷰·스트림 같은 긴 영상을 자막, 커버, 게시글 문구가 붙은 짧은 클립으로 만든다.", "로컬 우선이고 MIT 라이선스이며 구독이 없다. Windows 10/11 설치 프로그램, Docker, MCP 방식으로 쓸 수 있다.", "Python 3.10+와 FFmpeg가 필요하다(데스크톱 앱은 번들)."],
+      "why": "작업물이나 작업 과정 영상을 SNS용 짧은 클립으로 자동 변환하는 데 바로 쓸 수 있다.",
+      "howto": "Claude Code 연동: claude mcp add autoclip -- uvx autoclip-mcp. 스킬 설치는 npx skills add zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source": "GitHub"
+    },
+    {
+      "title": "n8n 'nod': 자기 컴퓨터를 가지고 실제 웹사이트에서 일하는 오픈소스 개인 에이전트",
+      "category": "tools",
+      "score": 62,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 주간 +1,424 · 스타 4.8k",
+      "summary": ["n8n이 낸 오픈소스 개인 에이전트로 청구서 챙기기, 통화 준비, 체험판 해지 같은 일을 실제 웹사이트에서 처리한다.", "내 컴퓨터에서 돌고 모델도 직접 고르며, 행동 전에 먼저 물어본다.", "소스 설치는 Node.js 24.21+, pnpm, Docker가 필요하다. macOS·Windows 데스크톱 다운로드도 있다."],
+      "why": "반복적인 웹 잡무를 맡기는 개인 자동화 에이전트를 직접 돌려볼 수 있다.",
+      "howto": "git clone https://github.com/n8n-io/nod.git && cd nod && corepack enable && pnpm start",
+      "url": "https://github.com/n8n-io/nod",
+      "source": "GitHub"
+    },
+    {
+      "title": "heretic: 학습 없이 언어 모델의 검열·아첨 성향을 줄이는 도구",
+      "category": "tools",
+      "score": 52,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 일간 +199",
+      "summary": ["학습 없이 언어 모델을 수정해 검열을 제거하거나 아첨 성향을 줄이는 도구다.", "자세한 사용법과 한계는 원문 참고."],
+      "why": "로컬 모델을 게임 NPC나 도구에 붙일 때 거절 응답을 조절하는 방법을 알아볼 수 있다.",
+      "howto": "원문 참고",
+      "url": "https://github.com/p-e-w/heretic",
+      "source": "GitHub"
+    },
+    {
+      "title": "PaperOrchestra: 구글 리서치의 논문 작성 멀티에이전트 프레임워크",
+      "category": "research",
+      "score": 55,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 일간 +156 · 스타 6.8k",
+      "summary": ["자동 AI 연구 논문 작성을 위한 멀티에이전트 프레임워크다.", "원자료 폴더와 LaTeX 템플릿 폴더를 넣고 CLI로 실행하며, Streamlit 데모도 있다.", "커밋이 8개뿐인 초기 저장소다."],
+      "why": "과제·졸업 작품 문서처럼 자료를 긴 글로 묶는 에이전트 워크플로 구조를 참고할 수 있다.",
+      "howto": "./paper_writing_cli.sh 또는 Python CLI에 --raw_materials_dir 와 --latex_template_dir 지정",
+      "url": "https://github.com/google-research/paper-orchestra",
+      "source": "GitHub"
+    }
+  ]
+}
