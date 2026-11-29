@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-30",
+  "note": "오늘은 날짜가 확인되는 신규 소식이 적어 6건만 실었다.",
+  "items": [
+    {
+      "title": "FreeVideo — 8GB VRAM 그래픽카드로 돌리는 로컬 영상 생성(MiniMax H3, ComfyUI)",
+      "category": "creative",
+      "score": 84,
+      "published": "2026-11-30",
+      "buzz": "GitHub Trending 일간 +95 · 5.4k★",
+      "summary": [
+        "MiniMax H3 영상 모델을 소비자용 GPU에서 로컬로 돌리는 오픈소스 추론 엔진이다.",
+        "ComfyUI 플러그인과 Windows/macOS/Linux 런처를 제공하고, v0.5.0(11/10)에서 H3 Image(최대 16MP)도 지원한다.",
+        "NVIDIA RTX 30 시리즈 이상(VRAM 8GB 권장, 시스템 RAM 16GB)만 지원하고 모델 가중치는 MiniMax H3 커뮤니티 라이선스(지역·사용 제한)를 따른다."
+      ],
+      "why": "영상학과 작업에서 클라우드 크레딧 없이 로컬로 영상 소스를 뽑아 After Effects에 넣어볼 수 있다.",
+      "howto": "Windows는 FreeVideo.exe를 받아 'Install & launch'를 누른다. 기존 ComfyUI는 `cd ComfyUI/custom_nodes && git clone https://github.com/FlashML-org/FreeVideo.git` 후 재시작.",
+      "url": "https://github.com/FlashML-org/FreeVideo",
+      "source": "GitHub"
+    },
+    {
+      "title": "phone-harness — 코딩 에이전트가 실제 폰(Android/iPhone)을 조작하는 스킬",
+      "category": "skills",
+      "score": 82,
+      "published": "2026-11-30",
+      "buzz": "GitHub Trending 일간 +138 · 6.4k★",
+      "summary": [
+        "에이전트가 폰 화면을 읽고 탭·스크롤·입력을 하게 해주는 MIT 라이선스 오픈소스다.",
+        "폰에는 아무것도 설치하지 않으며, README의 설정 프롬프트를 코딩 에이전트에 보내면 CLI 설치와 스킬 등록을 대신 해준다.",
+        "Android는 adb(USB 디버깅), iPhone은 macOS 15+와 iPhone Mirroring이 필요하다. 클라우드 폰은 유료다."
+      ],
+      "why": "안드로이드 앱이나 모바일 게임(로블록스 등)을 만들 때 실제 기기 테스트를 Claude Code에 맡길 수 있다.",
+      "howto": "uv로 Python 3.12 환경에 `phone-harness` CLI를 설치하고 `phone-harness skill`로 스킬을 등록한다. 점검은 `phone-harness doctor`, 기본 기기는 `phone-harness config set platform ios|android`.",
+      "url": "https://github.com/phone-harness/phone-harness",
+      "source": "GitHub"
+    },
+    {
+      "title": "treg — 에이전트 도구용 'OpenRouter': 토큰 하나로 외부 API·스킬 호출",
+      "category": "skills",
+      "score": 77,
+      "published": "2026-11-30",
+      "buzz": "GitHub Trending 일간 +56 · 9.9k★",
+      "summary": [
+        "하나의 base URL과 토큰으로 서드파티 도구 카탈로그를 호출하고 호출당 과금하는 에이전트 도구 레지스트리다.",
+        "팀의 키·스킬·CLI를 서버에 공유하면 자격 증명을 노출하지 않고 팀원 에이전트가 쓸 수 있다.",
+        "카탈로그 호출은 선불 잔액에서 차감되고(잔액 부족 시 HTTP 402), 본인 키 사용분은 과금되지 않는다."
+      ],
+      "why": "API 키를 일일이 관리하지 않고 웹앱·툴 개발 중 에이전트에게 여러 외부 서비스를 붙일 때 유용하다.",
+      "howto": "Claude Code에서 `/plugin marketplace add superdesigndev/treg` → `/plugin install treg@treg` → `/mcp`에서 treg 로그인. 다른 에이전트는 `npx skills add superdesigndev/treg -s treg`.",
+      "url": "https://github.com/superdesigndev/treg",
+      "source": "GitHub"
+    },
+    {
+      "title": "wshobson/agents — 플러그인 93개·스킬 185개를 한 마켓플레이스로",
+      "category": "skills",
+      "score": 74,
+      "published": "2026-11-30",
+      "buzz": "GitHub Trending 일간 +49 · 43k★",
+      "summary": [
+        "Claude Code 플러그인 형식으로 한 번 작성하면 Codex CLI·Cursor·OpenCode·Copilot용으로 변환해주는 MIT 저장소다.",
+        "플러그인 93개, 스킬 185개, 에이전트 199개, 커맨드 103개가 들어 있다.",
+        "양이 많아 필요한 플러그인만 골라 설치해야 컨텍스트가 낭비되지 않는다."
+      ],
+      "why": "Python/PyQt 툴이나 웹앱 개발용 서브에이전트·스킬을 직접 만들지 않고 골라 쓸 수 있다.",
+      "howto": "Claude Code에서 `/plugin marketplace add wshobson/agents` 후 `/plugin install python-development@claude-code-workflows`.",
+      "url": "https://github.com/wshobson/agents",
+      "source": "GitHub"
+    },
+    {
+      "title": "Meta Astryx — 에이전트가 쓰도록 만든 React 디자인 시스템(베타)",
+      "category": "skills",
+      "score": 73,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 주간 +2,042 · 33.9k★",
+      "summary": [
+        "Meta가 8년간 내부에서 쓴 오픈소스 디자인 시스템으로 컴포넌트 150개 이상, 다크 모드, 테마 7종을 제공한다.",
+        "`init`이 사용 가이드를 AGENTS.md와 CLAUDE.md에 써줘서 AI가 추측 없이 Astryx로 UI를 만든다.",
+        "현재 베타이며 React 19 이상이 필요하다."
+      ],
+      "why": "웹앱 UI를 Claude Code로 만들 때 일관된 디자인을 바로 얻을 수 있다.",
+      "howto": "`npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex` 후 `npm i -D @astryxdesign/cli`, 이어서 `npx @astryxdesign/cli init`.",
+      "url": "https://github.com/meta/astryx",
+      "source": "GitHub"
+    },
+    {
+      "title": "AG-UI — 에이전트를 앱 화면에 연결하는 오픈 프로토콜 v1.0",
+      "category": "tools",
+      "score": 66,
+      "published": "2026-11-29",
+      "buzz": "GitHub Trending 주간 +1,105 · 22k★",
+      "summary": [
+        "스트리밍 텍스트·툴 호출·공유 상태·사람 승인 대기를 양방향 이벤트로 주고받는 프로토콜이다.",
+        "스펙은 1.0으로 고정됐고 TypeScript/Python/.NET SDK가 생성된다. Claude Agent SDK, Google ADK, Mastra 등을 지원한다.",
+        "생성 템플릿은 OpenAI 키를 쓰므로 다른 모델은 직접 바꿔야 한다."
+      ],
+      "why": "에이전트 기능이 들어간 웹앱을 만들 때 프론트-에이전트 연결 방식을 표준으로 잡을 수 있다.",
+      "howto": "`npx create-ag-ui-app@latest`로 스캐폴딩 후 `npm run dev`. 키 없이 시험하려면 `pip install ag-ui-protocol fastapi uvicorn`.",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "source": "GitHub"
+    }
+  ]
+}
