@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "note": "오늘은 신선도·중복 기준을 통과하고 원문(GitHub)으로 확인된 소식이 5건뿐이라 5건만 실었다. 검색에서 확인되지 않거나 7일을 넘긴 소식, 최근 7일간 이미 실은 저장소는 제외했다.",
+  "items": [
+    {
+      "title": "Graphify — 코드베이스를 지식 그래프로 바꿔 Claude Code가 구조를 질의하게 하는 스킬",
+      "category": "skills",
+      "score": 88,
+      "published": "2026-11-30",
+      "buzz": "GitHub 155k★ · 11/30 v0.9.124 릴리스",
+      "summary": [
+        "코드·문서·SQL 스키마·설정·PDF를 하나의 지식 그래프로 만들어 `/graphify` 스킬로 질의하는 오픈소스 도구다.",
+        "코드는 tree-sitter AST로 로컬 파싱하며 벡터 저장소를 쓰지 않는다고 밝힌다. 11/30에 GitHub Actions 워크플로의 bash 실행·import 추출을 추가한 0.9.124가 나왔다.",
+        "Claude Code가 기본 대상이고 Cursor·Codex·Gemini CLI 등에서도 쓴다. PyPI 패키지명이 `graphifyy`(y 두 개)인 점에 주의."
+      ],
+      "why": "PyQt·Godot 프로젝트가 커질수록 Claude Code가 파일을 매번 다시 훑는 낭비를 줄이고 구조 질문에 답하게 할 수 있다.",
+      "howto": "`uv tool install graphifyy`(또는 `pipx install graphifyy`) → `graphify install` → 프로젝트에서 `/graphify .` 실행.",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "source": "GitHub"
+    },
+    {
+      "title": "Godot AI — Claude Code·Codex가 실행 중인 Godot 에디터를 직접 조작하는 MCP 서버",
+      "category": "skills",
+      "score": 87,
+      "published": "2026-11-30",
+      "buzz": "GitHub 3.8k★ · 11/30 커밋",
+      "summary": [
+        "MIT 라이선스 MCP 서버 겸 에디터 플러그인으로, 46개 도구·120여 개 연산으로 씬·노드·스크립트·시그널·UI·머티리얼·애니메이션을 만든다.",
+        "Godot 4.7 이상이 필요하고 GDScript는 완전 지원, C#은 텍스트 편집만 된다.",
+        "Python 서버를 돌리는 `uv`가 먼저 설치돼 있어야 한다."
+      ],
+      "why": "Godot로 게임을 만드는 독자가 에디터 안 씬 구성까지 Claude Code에 맡길 수 있다.",
+      "howto": "uv 설치 → Godot AssetLib 또는 GitHub 릴리스로 `addons/godot_ai/`에 설치 → 프로젝트 설정 > 플러그인에서 Godot AI 활성화 → 독의 Configure 버튼으로 Claude Code/Codex 연결(프로젝트 폴더에서 Godot를 실행하고 `claude`를 한 번 열어 승인).",
+      "url": "https://github.com/hi-godot/godot-ai",
+      "source": "GitHub"
+    },
+    {
+      "title": "Godot-MCP(IvanMurzak) v0.44.0 — Godot용 또 하나의 AI 에이전트 연동",
+      "category": "skills",
+      "score": 74,
+      "published": "2026-11-28",
+      "buzz": "11/28 v0.44.0 릴리스",
+      "summary": [
+        "Godot 에디터를 MCP로 AI 에이전트에 연결하는 Apache-2.0 프로젝트의 v0.44.0이 11/28에 나왔다.",
+        "에디터·게임 값 계층을 RQL 하나로 통일하는 호환성 깨짐 변경(ReflectorNet 변환기 제거)이 들어갔고, 기본값 없는 nullable 도구 매개변수를 필수로 취급하던 버그와 구조화 도구 결과의 비텍스트 블록이 사라지던 버그가 고쳐졌다.",
+        "Tilemap·Terrain3D·PhantomCamera용 확장 패키지(1.1.6)도 함께 갱신됐다."
+      ],
+      "why": "Godot AI와 비교해 C# 중심이거나 확장 플러그인이 필요한 프로젝트에 맞는 쪽을 고를 수 있다.",
+      "howto": "설치 방법은 원문 참고. 릴리스 페이지에서 v0.44.0 에셋을 받는다.",
+      "url": "https://github.com/IvanMurzak/Godot-MCP/releases",
+      "source": "GitHub"
+    },
+    {
+      "title": "Diagram Design — 52종 편집 스타일 다이어그램을 HTML+SVG로 뽑는 스킬, 11/30 CI 액션 추가",
+      "category": "skills",
+      "score": 78,
+      "published": "2026-11-30",
+      "buzz": "GitHub Trending 일간 +685 · 76.2k★",
+      "summary": [
+        "Claude Code·Codex·Cursor 등에서 쓰는 다이어그램 스킬로, 빌드 없이 JS·외부 이미지 의존이 없는 단일 HTML+SVG 파일을 만든다.",
+        "draw.io·Mermaid·Excalidraw·PlantUML 파일을 이 디자인으로 다시 그려주고 SVG/PNG로 내보낼 수 있다. 11/30 커밋으로 저장소에 올린 다이어그램의 레이아웃 문제를 재검사하는 GitHub Action이 추가됐다.",
+        "플러그인 매니페스트는 2.6.182 버전."
+      ],
+      "why": "기획서·발표 자료·모션그래픽 구성도를 깔끔한 SVG로 빠르게 뽑아 After Effects 작업의 소스로 쓸 수 있다.",
+      "howto": "`npx skills add cathrynlavery/diagram-design` 또는 Claude Code에서 `/plugin marketplace add cathrynlavery/diagram-design` 후 `/plugin install diagram-design@diagram-design`.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "GitHub"
+    },
+    {
+      "title": "Claude Code v2.1.332 — MCP 서버가 스킬을 제공(베타), PreSkillShellCommand 훅 추가",
+      "category": "claude",
+      "score": 86,
+      "published": "2026-11-25",
+      "buzz": "공식 릴리스",
+      "summary": [
+        "MCP 서버가 제공하는 스킬이 `/` 메뉴에 `server:skill` 형태로 나타난다(베타).",
+        "스킬·커맨드가 불러올 때 실행하는 인라인 셸 명령을 거부할 수 있는 `PreSkillShellCommand` 훅이 생겼다.",
+        "멈춤 현상(이름 있는 파이프 읽기, 출력이 끝없는 훅, MCP 서버의 stdout 폭주 등)과 자동 압축 실패 처리가 개선됐고, Google Cloud·Foundry의 `sonnet`은 Sonnet 5.5로 매핑된다."
+      ],
+      "why": "스킬을 MCP 서버로 배포·공유하는 흐름이 열리고, 훅으로 스킬 속 셸 명령을 통제할 수 있어 Windows 툴 개발용 환경을 더 안전하게 꾸릴 수 있다.",
+      "howto": "`claude update`로 업데이트한 뒤 `/` 메뉴에서 `server:skill` 항목을 확인한다. 훅 설정은 settings.json의 hooks 항목 참고.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+      "source": "GitHub 릴리스"
+    }
+  ]
+}
