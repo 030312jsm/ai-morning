@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-03",
+  "note": "신규 소식이 적은 날 — 최근 7일 이내이고 날짜·내용을 확인한 6건만 실었습니다.",
+  "items": [
+    {
+      "title": "Claude Code v2.1.334: /model 검색창, 자동 압축 창 크기 설정",
+      "category": "claude",
+      "score": 84,
+      "published": "2026-12-01",
+      "buzz": "공식 릴리스",
+      "summary": ["Claude Code v2.1.334가 12월 1일 나왔다.", "/model 목록이 25개를 넘으면 검색창이 뜨고, /config에 Auto-compact window 행이 추가돼 /autocompact로 정한 크기를 볼 수 있다.", "thinking을 끈 상태에서 요청이 실패하던 문제와 mTLS 인증서 전환 문제가 수정됐다."],
+      "why": "긴 세션에서 컨텍스트 압축 시점을 직접 조절할 수 있어 대형 프로젝트 작업이 안정된다.",
+      "howto": "`claude update` 후 `/config`에서 Auto-compact window를 확인하고 `/autocompact`로 크기를 바꾼다.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "source": "GitHub anthropics/claude-code"
+    },
+    {
+      "title": "Codex 0.173.0: 상태줄 정렬, MCP 연결 공유, 훅 onFailure 옵션",
+      "category": "tools",
+      "score": 78,
+      "published": "2026-12-02",
+      "buzz": "공식 릴리스",
+      "summary": ["Codex 0.173.0이 안정(Latest) 릴리스로 12월 2일 나왔다.", "상태줄 좌/중/우/균등 정렬, 터미널 Markdown의 Mermaid·LaTeX 렌더링 개선, MCP 연결 기본 공유가 들어갔다.", "훅에 onFailure 옵션이 생겨 실패 시 도구 실행을 막을 수 있다."],
+      "why": "Codex를 병행해 쓰면 훅으로 안전장치를 걸 수 있고 MCP 서버 중복 연결이 줄어든다.",
+      "howto": "Codex를 최신으로 업데이트한 뒤 훅 설정에 onFailure를 지정한다. 세부 문법은 릴리스 노트 참고.",
+      "url": "https://github.com/openai/codex/releases",
+      "source": "GitHub openai/codex"
+    },
+    {
+      "title": "CodeGraph: 코드 지식 그래프를 MCP로 제공해 에이전트의 파일 탐색 줄이기",
+      "category": "skills",
+      "score": 82,
+      "published": "2026-12-02",
+      "buzz": "GitHub 79.4k★, 오늘 급상승",
+      "summary": ["코드의 심볼·호출 관계·의존성을 로컬에 미리 색인하고 코드가 바뀌면 자동 동기화하는 도구다.", "에이전트는 grep 대신 MCP 서버로 그래프를 조회한다. API 키 없이 100% 로컬로 동작한다.", "Claude Code, Codex CLI, Cursor 등 다수 에이전트를 지원한다."],
+      "why": "Python/PyQt나 Godot 프로젝트가 커질수록 탐색 토큰과 시간이 줄어든다.",
+      "howto": "`npm i -g @colbymchenry/codegraph` 후 `codegraph install`로 에이전트에 연결하고, 프로젝트 안에서 `codegraph init`을 실행한다.",
+      "url": "https://github.com/colbymchenry/codegraph",
+      "source": "GitHub"
+    },
+    {
+      "title": "Academic Research Skills: 연구·집필·리뷰 10단계 Claude Code 스킬 모음",
+      "category": "skills",
+      "score": 66,
+      "published": "2026-11-26",
+      "buzz": "GitHub 59.4k★, 오늘 트렌딩",
+      "summary": ["연구부터 집필·리뷰·수정·마무리까지 10단계 파이프라인 오케스트레이터와 개별 스킬로 구성된다.", "단계마다 사람의 확인을 받는 방식이다.", "v3.24.5가 11월 26일 릴리스됐다."],
+      "why": "영상학과 과제 리서치·보고서 작성에 스킬로 바로 쓸 수 있다.",
+      "howto": "`/plugin marketplace add Imbad0202/academic-research-skills` 후 `/plugin install academic-research-skills`.",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "GitHub Spec Kit 1.4.7: 스펙 주도 개발 툴킷, 커뮤니티 확장 디렉터리 추가",
+      "category": "skills",
+      "score": 70,
+      "published": "2026-12-02",
+      "buzz": "GitHub 153.5k★",
+      "summary": ["GitHub의 스펙 주도 개발(SDD) 툴킷으로 에이전트용 템플릿과 프로세스를 제공한다.", "1.4.7은 UTF-8 출력 수정, PowerShell 5.1 지원 중단 예고, 커뮤니티 통합·확장 디렉터리를 추가했다.", "Python 3.11+와 uv가 필요하다."],
+      "why": "Windows에서 PowerShell을 쓰는 독자는 5.1 지원 중단 예고를 알아둘 만하고, 큰 앱을 스펙부터 쌓을 때 유용하다.",
+      "howto": "`uv tool install specify-cli` 후 `specify init my-project --integration <에이전트 키>`. 키 목록은 공식 문서 참고.",
+      "url": "https://github.com/github/spec-kit/releases",
+      "source": "GitHub github/spec-kit"
+    },
+    {
+      "title": "MarkItDown: PDF·Office·이미지·유튜브를 Markdown으로 변환",
+      "category": "tools",
+      "score": 62,
+      "published": "2026-12-02",
+      "buzz": "GitHub 약 200k★, 오늘 트렌딩",
+      "summary": ["PDF, PPT, Word, Excel, 이미지, 오디오, HTML, ZIP, YouTube URL 등을 Markdown으로 바꾸는 Python 도구다.", "LLM 입력 전처리용이다.", "Python 3.10~3.14를 지원한다."],
+      "why": "강의 자료나 기획서를 Claude Code에 먹이기 전에 변환해 컨텍스트 낭비를 줄인다.",
+      "howto": "`pip install 'markitdown[all]'` 후 `markitdown 파일.pdf > 파일.md`(CLI 사용법은 README 참고).",
+      "url": "https://github.com/microsoft/markitdown",
+      "source": "GitHub"
+    }
+  ]
+}
