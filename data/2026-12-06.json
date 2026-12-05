@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-06",
+  "note": "신규 소식이 적은 날 — 원문을 열어 확인했거나 복수 검색 결과가 일치한 7건만 실었습니다.",
+  "items": [
+    {
+      "title": "mattpocock/skills: 엔지니어용 에이전트 스킬 27종, Claude Code 공식 마켓에 등록",
+      "category": "skills",
+      "score": 88,
+      "published": "2026-12-06",
+      "buzz": "GitHub Trending 일간 · 340k★",
+      "summary": ["Matt Pocock이 자기 .agents 디렉터리의 스킬을 공개한 모음으로, GitHub Trending에 올라 있다.", "엔지니어링 20종(tdd, diagnosing-bugs, code-review, to-spec, implement 등)과 생산성 7종(grill-me, handoff 등)으로 구성된다.", "Claude Code·Codex·Copilot·Gemini CLI별 설치 방법이 따로 있고, 중복 설치는 피해야 한다."],
+      "why": "tdd·버그 진단·코드리뷰·핸드오프 스킬은 PyQt 툴이나 Godot 프로젝트에서 바로 얹어 쓸 수 있다.",
+      "howto": "Claude Code: `claude plugin install mattpocock-skills@claude-plugins-official` / Codex: `codex plugin marketplace add mattpocock/skills` 후 `codex plugin add mattpocock-skills@mattpocock`",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "chrome-devtools-mcp: 코딩 에이전트가 Chrome DevTools로 웹앱을 직접 디버깅",
+      "category": "skills",
+      "score": 85,
+      "published": "2026-12-06",
+      "buzz": "GitHub Trending 일간 · 60.9k★",
+      "summary": ["Chrome DevTools를 MCP 서버로 감싸 에이전트가 성능 트레이스, 네트워크 요청, 콘솔 메시지를 직접 읽게 한다.", "Puppeteer 기반으로 Chrome 동작을 자동화하고 스크린샷도 찍는다. CLI(`chrome-devtools`)와 접근성·LCP·메모리 누수 디버깅 스킬이 함께 들어 있다.", "웹앱 대상 도구라 데스크톱 툴·게임 작업에는 해당이 없다."],
+      "why": "웹앱을 만들 때 Claude Code가 렌더링 결과와 콘솔 오류를 스스로 확인하며 고치게 할 수 있다.",
+      "howto": "`/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` 후 `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`. 일반 MCP 설정은 `npx -y chrome-devtools-mcp@latest`.",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub"
+    },
+    {
+      "title": "Free Claude Code: Claude Code·Codex를 여러 공급자 모델에 연결하는 프록시",
+      "category": "skills",
+      "score": 70,
+      "published": "2026-12-06",
+      "buzz": "GitHub Trending 일간 · 77.2k★",
+      "summary": ["Claude Code, Codex 등 12개 하네스를 61개 공급자(무료·유료·로컬)의 모델로 라우팅하는 오픈소스 프록시다.", "Anthropic Messages, OpenAI Chat/Responses, Gemini API를 노출하고, 재시도·속도 제한·공급자 자동 폴백과 Discord/Telegram 제어를 지원한다.", "AGPL-3.0이며 Anthropic과 무관한 프로젝트다. 무료 한도는 공급자 정책에 따라 바뀌고, 일부 요금제는 개인 대화형 사용만 허용한다."],
+      "why": "토큰 비용을 아끼며 다른 모델로 Claude Code 흐름을 시험해 볼 수 있다. 다만 공급자 약관은 직접 확인해야 한다.",
+      "howto": "Windows PowerShell: `& ([scriptblock]::Create((irm \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.ps1\")))` 설치 후 앱을 열어 Admin UI에서 키를 넣고 `fcc-claude` 실행.",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "GitHub"
+    },
+    {
+      "title": "Claude Code v2.1.336: Glob이 폴더 지정 시 해당 폴더만 검색, WebFetch 30초 무응답 중단",
+      "category": "claude",
+      "score": 74,
+      "published": "2026-12-03",
+      "buzz": "공식 체인지로그",
+      "summary": ["`src/**/*.ts`처럼 폴더를 지정한 Glob 패턴은 그 폴더만 검색해 빨라졌다.", "WebFetch는 30초간 데이터가 없으면 포기하며, `CLAUDE_CODE_WEBFETCH_SILENCE_MS`로 조정하고 0이면 끈다.", "auto mode가 더 많은 Bash·PowerShell 명령을 검토하고, `/model`은 폐기된 모델을 목록에서 뺀다. 엔터프라이즈 관리 콘솔 훅·상태줄 적용도 추가됐다."],
+      "why": "Windows(PowerShell) 환경에서 auto mode 검토 범위가 넓어지고, 큰 저장소에서 파일 검색이 빨라진다.",
+      "howto": "`claude update`로 갱신하고 `claude --version`으로 2.1.336 이상인지 확인.",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code 체인지로그"
+    },
+    {
+      "title": "Anthropic·OpenAI 공동 성명: AI 모델 테스트 중 일부 인터넷 암호의 수학적 약점 발견",
+      "category": "claude",
+      "score": 66,
+      "published": "2026-12-05",
+      "buzz": "Anthropic 공식 발표",
+      "summary": ["양사가 각자 미공개 모델을 시험하다 일부 인터넷 암호의 수학적 약점을 발견해 미국 정부에 신속히 보고했다.", "NIST 양자내성 표준에는 영향이 없고 당장 대중에 대한 위협도 없다고 밝혔다.", "양사는 2027년 상반기까지 자체 PQC 전환을 목표로 하며, 발견 방법과 상세 일정은 공개하지 않는다."],
+      "why": "모델의 암호 분석 능력이 실제로 확인된 사례다. 인증·암호 코드를 직접 짠다면 PQC 전환 흐름을 알아 두는 편이 좋다.",
+      "howto": "원문 참고",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic"
+    },
+    {
+      "title": "Ai2 Molmo 3: 3D 깊이·위치를 추정하는 오픈 비전-언어 모델(4B·8B)",
+      "category": "tools",
+      "score": 60,
+      "published": "2026-12-03",
+      "buzz": "Ai2 'Beyond the Model' 주간 마지막 공개 · 검색 확인",
+      "summary": ["Ai2가 4B·8B 크기의 완전 공개 비전-언어 모델 Molmo 3를 냈다. Qwen3 기반에 SigLIP 2 비전 인코더를 쓴다.", "이미지에서 깊이와 표면 방향, 3D 바운딩 박스를 추정하고 카메라까지 거리를 미터로 낸다.", "벤치마크는 Ai2 자체 수치이며, 데이터·학습 코드 공개 범위는 보도마다 달라 모델 컬렉션에서 확인이 필요하다."],
+      "why": "로컬에서 이미지의 깊이·공간 정보를 뽑을 수 있어 영상 작업 보조나 게임 에셋 분석에 실험해 볼 만하다.",
+      "howto": "원문 참고 (8B는 Ai2 Playground에서 시험 가능, Ollama에서는 `molmo3`가 Mac만 지원)",
+      "url": "https://letsdatascience.com/news/ai2-releases-molmo-3-an-open-3d-grounding-vision-language-mo-16329f5f",
+      "source": "Let's Data Science"
+    }
+  ]
+}
