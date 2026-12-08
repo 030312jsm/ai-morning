@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-09",
+  "note": "오늘은 신규 소식이 적어 12건만 실었다. tools·creative 분야는 확인된 새 소식이 부족했다.",
+  "items": [
+    {
+      "title": "OpenCLI: 로그인된 Chrome을 에이전트가 CLI로 조작",
+      "category": "skills",
+      "score": 90,
+      "published": "2026-12-08",
+      "buzz": "GitHub ★32.7k",
+      "summary": [
+        "웹사이트를 명령줄 도구로 바꾸고, 로그인된 Chrome을 AI 에이전트가 직접 조작하게 해 주는 Apache-2.0 CLI.",
+        "navigate·click·fill·extract·screenshot 같은 브라우저 기본 동작과 170개 이상 사이트 어댑터, Claude Code용 에이전트 스킬을 제공한다. 출력은 기본 JSON.",
+        "Node.js 20.18.1 이상과 Chrome Browser Bridge 확장이 필요하고, 로그인 세션이 만료되면 빈 데이터가 나온다. 사이트가 바뀌면 어댑터가 깨질 수 있다."
+      ],
+      "why": "웹앱 테스트나 반복 웹 작업을 Claude Code에 넘길 때 별도 API 없이 로그인 상태 그대로 쓸 수 있다.",
+      "howto": "`npm install -g @jackwener/opencli` 후 Chrome Web Store에서 Browser Bridge 확장을 설치하고 `opencli doctor`로 확인.",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source": "GitHub"
+    },
+    {
+      "title": "last30days v4.9.0: Reddit·HN·X·YouTube를 한 번에 조사하는 스킬",
+      "category": "skills",
+      "score": 84,
+      "published": "2026-12-02",
+      "buzz": "GitHub ★82.4k",
+      "summary": [
+        "Reddit, X, YouTube, TikTok, HN, Polymarket 등을 병렬로 검색해 반응 수로 점수를 매기고 하나의 브리프로 합쳐 주는 MIT 스킬.",
+        "v4.9.0(12/2)에서 뉴스 RSS가 기본 소스로 추가됐고 X·Reddit 쿠키 읽기와 파서 버그 수정이 들어갔다.",
+        "X·YouTube·TikTok은 선택 키나 로그인 설정이 필요하다. Reddit·HN·Polymarket·GitHub는 설정 없이 동작."
+      ],
+      "why": "새 툴이나 기술을 도입하기 전에 최근 30일 커뮤니티 반응을 빠르게 조사할 수 있다.",
+      "howto": "Claude Code에서 `/plugin marketplace add mvanhorn/last30days-skill` 후 `/plugin install last30days`.",
+      "url": "https://github.com/mvanhorn/last30days-skill/releases",
+      "source": "GitHub"
+    },
+    {
+      "title": "AutoClip v1.7.1: 긴 영상을 쇼츠로 자르는 로컬 도구 + Claude Code MCP",
+      "category": "creative",
+      "score": 82,
+      "published": "2026-12-08",
+      "buzz": "GitHub ★23.3k · 주간 +3.8k",
+      "summary": [
+        "긴 영상·링크·라이브 다시보기에서 하이라이트를 찾아 자막과 커버까지 만들어 주는 MIT 데스크톱 도구. OpusClip 대안을 표방한다.",
+        "v1.7.1(12/8)에서 가변 프레임레이트 자막 싱크, NLE 내보내기 정렬, Windows 템플릿 렌더링이 고쳐졌다. Ollama와 Whisper로 오프라인 구동도 가능.",
+        "데스크톱 설치본은 Apple Silicon Mac과 Windows x64만 지원하고 서명되지 않아 수동 허용이 필요하다. 클라우드 분석은 본인 API 키 비용이 든다."
+      ],
+      "why": "Windows에서 영상 작업을 하는 독자가 편집 전 단계 자동화에 바로 쓸 수 있다.",
+      "howto": "`claude mcp add autoclip -- uvx autoclip-mcp` (Python 3.10+, FFmpeg 필요). 데스크톱 앱은 GitHub Releases에서 설치.",
+      "url": "https://github.com/zhouxiaoka/autoclip/releases",
+      "source": "GitHub"
+    },
+    {
+      "title": "Claude Code v2.1.340: 조직별 effort 고정, accept edits의 mv 확인",
+      "category": "claude",
+      "score": 80,
+      "published": "2026-12-08",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "`lockedEffortLevel` 관리 설정으로 조직이 effort 수준을 고정할 수 있다. Vertex AI 조직용 Google 로그인도 `/login`에 추가됐다.",
+        "accept edits 모드가 모든 `mv` 전에 묻도록 바뀌었다. 헤드리스·백그라운드·예약 실행에는 `Bash(mv *)` 같은 허용 규칙이 필요하다.",
+        "Apple silicon Mac의 Intel Linux 컨테이너 크래시와 git 무응답 시 멈춤이 고쳐졌다."
+      ],
+      "why": "예약 작업이나 자동화에서 `mv`를 쓰는 경우 허용 규칙을 추가하지 않으면 멈출 수 있다.",
+      "howto": "`claude update` 후 필요하면 settings의 permissions에 `Bash(mv *)` 추가.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source": "GitHub Releases"
+    },
+    {
+      "title": "diagram-design: 자체 완결 HTML+SVG 다이어그램 스킬, 일주일 ★4.4k 증가",
+      "category": "skills",
+      "score": 78,
+      "published": "2026-12-08",
+      "buzz": "GitHub ★80.8k · 주간 +4.4k",
+      "summary": [
+        "Claude Code·Codex·Cursor 등에서 쓰는 다이어그램 제작용 스킬/플러그인으로, 결과물이 HTML+SVG 한 파일이다.",
+        "12/8에 플러그인 manifest 2.6.205~2.6.207이 연달아 올라왔고, 박스플롯·분해도 등 도식별 검증 스크립트가 보강됐다.",
+        "저장소 페이지에서 설치 명령은 확인하지 못했다."
+      ],
+      "why": "게임 설계도나 툴 구조도를 문서로 빠르게 뽑을 때 유용하다.",
+      "howto": "원문 참고 (README의 플러그인 설치 안내).",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "GitHub"
+    },
+    {
+      "title": "Claude Code v2.1.337: `/plugin install <git 주소>` 지원",
+      "category": "claude",
+      "score": 77,
+      "published": "2026-12-04",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "`/plugin install`이 git, https, `owner/repo` 주소를 직접 받는다.",
+        "Desktop·클라우드·Remote Control 세션에서 스킬을 \"Run in background\"로 실행할 수 있다.",
+        "워크트리·git 관련 멈춤과 auto mode 거부 문제가 고쳐졌다."
+      ],
+      "why": "마켓플레이스 등록 없이 GitHub 스킬·플러그인을 바로 설치할 수 있다.",
+      "howto": "`/plugin install owner/repo` 형태로 실행.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "source": "GitHub Releases"
+    },
+    {
+      "title": "Claude가 5시간 만에 찾아낸 왜소행성 후보",
+      "category": "research",
+      "score": 74,
+      "published": "2026-12-08",
+      "buzz": "Anthropic 리서치",
+      "summary": [
+        "토론토대 박사과정생이 Claude에게 공개 망원경 아카이브를 뒤지게 해 해왕성 너머의 왜소행성 후보(지름 약 700~900km)를 찾았다. MIT 팀도 TESS 데이터로 독립적으로 같은 천체를 발견했다.",
+        "Claude는 약 5시간 동안 이미지를 이동 천체 기준으로 정렬해 쌓는 소프트웨어를 직접 짰고, 가짜 천체를 심어 방법을 검증했다.",
+        "확정된 왜소행성이 아니라 후보이며, 크기는 반사율에 따라 달라진다. 글은 지시한 연구자 시점으로 쓰였다."
+      ],
+      "why": "에이전트에게 소프트웨어 작성부터 검증까지 맡기는 장시간 작업의 실제 사례다.",
+      "howto": "원문 참고.",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "source": "Anthropic"
+    },
+    {
+      "title": "Claude Code v2.1.335: `claude mcp add --web`, Interrupt 훅 추가",
+      "category": "claude",
+      "score": 73,
+      "published": "2026-12-03",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "`claude mcp add --web`으로 원격 MCP 서버를 claude.ai 커넥터로 추가할 수 있다.",
+        "턴이 중단될 때 발생하는 `Interrupt` 훅 이벤트와 `/model`·`/effort`·`/mcp` 등의 탭 자동완성이 추가됐다.",
+        "Linux용 `/desktop`, Windows용 `disableWindowsBashCommandSplit` 관리 설정도 들어갔다."
+      ],
+      "why": "훅으로 중단 시점에 정리 작업을 걸 수 있고, MCP를 웹과 CLI에서 같이 쓸 수 있다.",
+      "howto": "`claude mcp add --web <서버 주소>`. 훅은 settings의 hooks에 `Interrupt` 이벤트로 등록.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "source": "GitHub Releases"
+    },
+    {
+      "title": "Orca v1.4.299: Claude·Codex 계정 사용량 표시와 자동 전환",
+      "category": "tools",
+      "score": 72,
+      "published": "2026-12-08",
+      "buzz": "GitHub ★166k · 주간 +15.9k",
+      "summary": [
+        "Claude Code, Codex 등 여러 코딩 에이전트를 본인 구독으로 병렬 실행하는 MIT 데스크톱 앱.",
+        "12/8 하루에 v1.4.297~299가 나와 계정별 사용량 게이지, 한도 리셋 후 자동 전환, WSL 프로젝트 이동이 들어갔다.",
+        "기능 목록이 항상 뒤처진다고 README가 밝히므로 변경 로그를 확인하는 편이 낫다."
+      ],
+      "why": "Windows(WSL 포함)에서 여러 에이전트를 워크트리로 나눠 돌릴 때 구독 한도 관리가 편해진다.",
+      "howto": "orca.dev 또는 GitHub Releases에서 설치 (Homebrew: `stablyai/orca/orca`).",
+      "url": "https://github.com/stablyai/orca/releases",
+      "source": "GitHub Releases"
+    },
+    {
+      "title": "Alibaba HappyWan: 한 번에 최대 45초 영상 생성",
+      "category": "creative",
+      "score": 70,
+      "published": "2026-12-08",
+      "buzz": "TechNode·SCMP 보도 · 검색 확인",
+      "summary": [
+        "Alibaba가 HappyWan을 공개했다. 한 번의 생성으로 45초 길이 영상이 가능하다고 보도됐다.",
+        "텍스트·이미지 투 비디오, 첫/마지막 프레임 제어, 영상 편집을 지원하고 최대 70개 멀티모달 레퍼런스를 받는다. 480P~1080P 출력. fal이 출시 후 7일간 50% 할인 중.",
+        "12/6까지 공식 발표가 없었다는 트래커 글도 있다. 길이와 레퍼런스 수치는 매체별로 다르다."
+      ],
+      "why": "모션그래픽 소스 영상이나 긴 컷을 AI로 만들 때 후보로 볼 만하다.",
+      "howto": "원문 참고 (fal 플랫폼에서 HappyWan 선택).",
+      "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+      "source": "TechNode"
+    },
+    {
+      "title": "코딩 에이전트는 사회과학을 가속하나: 960명 무작위 실험",
+      "category": "research",
+      "score": 68,
+      "published": "2026-12-07",
+      "buzz": "Anthropic 리서치",
+      "summary": [
+        "양적 사회과학자 960명 중 400명에게 2개월 Claude Max를 무작위로 제공해 6개월간 추적했다.",
+        "지원받은 연구자는 경험적 프로젝트를 14% 더 시작했지만 제출·게재 논문은 4% 늘어 통계적으로 유의하지 않았다. 이미 쓰던 연구자는 논문이 27% 더 많았지만 무작위 배정이 아니다.",
+        "Anthropic이 직접 쓴 연구이고 성과 평가는 자동 채점기와 자가보고에 의존한다."
+      ],
+      "why": "코딩 에이전트가 시작은 늘리지만 마무리까지 늘리진 못한다는 점은 1인 개발에도 참고가 된다.",
+      "howto": "원문 참고.",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "source": "Anthropic"
+    },
+    {
+      "title": "Anthropic, 사전학습 손실 곡선으로 프런티어 속도를 가늠하는 법",
+      "category": "research",
+      "score": 55,
+      "published": "2026-12-04",
+      "buzz": "Anthropic 리서치",
+      "summary": [
+        "Jared Kaplan이 Anthropic의 사전학습 손실 곡선과 손실로 프런티어 AI 속도를 조절할 때의 장단점을 논의한 글.",
+        "원문을 열어 확인하지 않았고 리서치 목록의 요약만 확인했다.",
+        "세부 수치는 원문 참고."
+      ],
+      "why": "모델 발전 속도를 어떻게 측정하는지 알고 싶은 독자용.",
+      "howto": "원문 참고.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic"
+    }
+  ]
+}
