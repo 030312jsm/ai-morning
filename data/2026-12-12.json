@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-12",
+  "note": "오늘은 7일 이내 날짜가 확인되는 소식이 10건뿐이라 10건만 실었다. 영상·디자인 분야는 날짜와 사실을 확인한 소식이 없어 생략했다. 일부 항목은 원문 대신 검색 결과로 확인했다.",
+  "items": [
+    {
+      "title": "Claude Code v2.1.346: 샌드박스에서 새 git 저장소 생성 허용, 10분 넘는 timeout 수정",
+      "category": "claude",
+      "score": 90,
+      "published": "2026-12-11",
+      "buzz": "GitHub 릴리스 최신",
+      "summary": [
+        "macOS 샌드박스 설정 `sandbox.allowNewRepositories`가 추가돼 샌드박스 명령이 프로젝트 안에서 git 저장소를 clone·생성할 수 있다.",
+        "`claude -p`에서 timeout이 10분을 넘는 명령이 중간에 끊기던 문제가 고쳐졌고, 긴 대화·/rewind·백그라운드 세션·서브에이전트 버그도 수정됐다.",
+        "Linux 샌드박스는 이제 PATH 순서와 상관없이 시스템의 bwrap·socat을 실행한다. 필요하면 `sandbox.bwrapPath`/`socatPath`로 덮어쓴다."
+      ],
+      "why": "장시간 헤드리스 작업이나 샌드박스를 쓰는 개발 흐름에서 바로 체감되는 수정이다.",
+      "howto": "`claude update`로 갱신하고 `/changelog`에서 변경점을 확인한다.",
+      "url": "https://github.com/anthropics/claude-code/releases",
+      "source": "GitHub anthropics/claude-code"
+    },
+    {
+      "title": "Claude Code v2.1.340: Windows Bash 백슬래시 처리 변경, auto mode가 MCP 브라우저 동작 차단",
+      "category": "claude",
+      "score": 84,
+      "published": "2026-12-08",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "Windows에서 Bash가 Git Bash와 같은 방식으로 백슬래시를 처리하도록 바뀌었다. 백슬래시 두 개를 연속으로 쓰는 스킬·지침은 점검이 필요하다.",
+        "auto mode가 안전 검사에 걸린 MCP 서버의 브라우저·시뮬레이터 동작(예: Playwright 클릭)을 규칙으로 허용해 놔도 차단한다.",
+        "accept-edits 모드는 `mv`마다 확인을 묻는다. 헤드리스에서는 `Bash(mv *)` 같은 허용 규칙이 필요하다."
+      ],
+      "why": "Windows에서 PyQt 툴을 만드는 사람에게는 경로·이스케이프가 들어간 기존 스킬과 CLAUDE.md가 깨질 수 있어 확인할 가치가 있다.",
+      "howto": "`claude update` 후 `.claude/skills`와 CLAUDE.md에서 `\\\\\\\\` 같은 연속 백슬래시를 검색한다. 헤드리스에서 mv가 필요하면 `Bash(mv *)`를 허용 규칙에 넣는다.",
+      "url": "https://github.com/anthropics/claude-code/releases",
+      "source": "GitHub anthropics/claude-code"
+    },
+    {
+      "title": "cloudflare/security-audit-skill: 6단계 보안 감사를 수행하는 코딩 에이전트 스킬",
+      "category": "skills",
+      "score": 88,
+      "published": "2026-12-12",
+      "buzz": "GitHub Trending 오늘 +453★ (총 85.1k★)",
+      "summary": [
+        "Cloudflare가 낸 스킬로, 코드베이스 전체 감사, CI에서 변경분 리뷰, 6단계 심층 워크플로를 지원한다.",
+        "결과는 독립적으로 검증된 기계 판독형 findings로 나온다.",
+        "Node.js 18 이상과 git이 필요하다. 릴리스는 아직 없다."
+      ],
+      "why": "웹앱·게임 서버를 혼자 만들 때 배포 전 보안 점검을 에이전트에 맡길 수 있다.",
+      "howto": "`git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill` 후 `cp -rL ~/src/security-audit-skill/skills/security-audit ~/.claude/skills/security-audit` (Codex는 `~/.codex/skills/`).",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source": "GitHub"
+    },
+    {
+      "title": "khazix-skills: Claude Code·Codex 등 40여 에이전트용 스킬 7종 (멀티모델 협업 포함)",
+      "category": "skills",
+      "score": 82,
+      "published": "2026-12-12",
+      "buzz": "GitHub Trending 오늘 +175★ (총 23.4k★)",
+      "summary": [
+        "Agent Skills 표준을 따르는 스킬 7종 모음: agent-cast(멀티모델 협업), leader, storage-analyzer, aihot, neat-freak, hv-analysis, khazix-writer.",
+        "Claude Code 플러그인 마켓플레이스와 Codex 플러그인 양쪽으로 설치할 수 있고 MIT 라이선스다.",
+        "스킬 설명은 중국어권 사용자 중심일 수 있다."
+      ],
+      "why": "플러그인 한 줄로 설치되고 Claude Code와 Codex를 함께 쓰는 사람에게 맞는다.",
+      "howto": "Claude Code: `/plugin marketplace add KKKKhazix/khazix-skills` → `/plugin install khazix-skills@khazix-skills`. Codex: `codex plugin marketplace add KKKKhazix/khazix-skills` → `codex plugin add khazix-skills@khazix-skills`.",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "ponytail: 에이전트가 코드를 덜 쓰게 만드는 플러그인 (/ponytail-review, /ponytail-audit)",
+      "category": "skills",
+      "score": 80,
+      "published": "2026-12-12",
+      "buzz": "GitHub Trending 오늘 +645★ (총 209k★)",
+      "summary": [
+        "'가장 게으른 시니어 개발자처럼' 생각하게 해서 필요한 코드만 쓰게 하는 MIT 프롬프트·플러그인이다.",
+        "`/ponytail-review`와 `/ponytail-audit` 커맨드가 포함돼 있다.",
+        "Claude Code·Codex 마켓플레이스 설치를 지원하고, 다른 에이전트는 AGENTS.md나 SKILL.md로 쓴다."
+      ],
+      "why": "AI가 코드를 과하게 불려 놓는 문제를 줄이는 데 쓸 수 있고, 게임·툴 프로젝트를 가볍게 유지하는 데 도움이 된다.",
+      "howto": "`/plugin marketplace add DietrichGebert/ponytail` → `/plugin install ponytail@ponytail`. Codex는 `codex plugin marketplace add DietrichGebert/ponytail` → `codex plugin add ponytail@ponytail`.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub"
+    },
+    {
+      "title": "hindsight: 쓸수록 배우는 에이전트 메모리, Claude Code용 설치기 제공",
+      "category": "skills",
+      "score": 76,
+      "published": "2026-12-12",
+      "buzz": "GitHub Trending 오늘 +1,288★ (총 70.8k★)",
+      "summary": [
+        "retain·recall·reflect 연산과 메모리 뱅크로 에이전트가 세션을 넘어 학습하게 하는 MIT 오픈소스다.",
+        "Claude Code 등 CLI 에이전트용 설치 패키지와 문서용 스킬이 따로 있다."
+      ],
+      "why": "여러 날에 걸친 개인 프로젝트에서 작업 맥락을 계속 이어 가고 싶을 때 쓸 수 있다.",
+      "howto": "`npx @vectorize-io/hindsight-coding-agents install claude-code` (문서 스킬만: `npx skills add https://github.com/hindsightai/hindsight --skill hindsight-docs`).",
+      "url": "https://github.com/hindsightai/hindsight",
+      "source": "GitHub"
+    },
+    {
+      "title": "forcedotcom/sf-skills: Salesforce 공식 에이전트 스킬 모음",
+      "category": "skills",
+      "score": 55,
+      "published": "2026-12-12",
+      "buzz": "GitHub Trending 오늘 +213★ (총 1.5k★)",
+      "summary": [
+        "Agentforce, Lightning, Flow, Apex, SOQL, LWC용 스킬·플러그인·샘플 앱 모음(Apache-2.0)이다.",
+        "Claude Code, Codex, Cursor 등 스킬을 지원하는 도구에서 쓸 수 있다."
+      ],
+      "why": "Salesforce 개발이 아니면 직접 쓸 일은 적지만, 회사가 스킬을 어떻게 패키징하는지 참고할 만하다.",
+      "howto": "`npx skills add forcedotcom/sf-skills`",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "Qwen4-35B-A3B: Qwen4 계열 첫 오픈웨이트 모델 (Apache 2.0, 1M 컨텍스트)",
+      "category": "tools",
+      "score": 74,
+      "published": "2026-12-04",
+      "buzz": "검색 확인 · 2곳 이상 일치",
+      "summary": [
+        "Alibaba가 35B MoE(토큰당 3B 활성) 모델을 Hugging Face와 ModelScope에 Apache 2.0으로 공개했다.",
+        "네이티브 1M 토큰 컨텍스트와 이미지 입력을 지원한다. 날짜는 출처에 따라 12월 3일 또는 4일로 갈린다.",
+        "Qwen은 Qwen4 오픈 모델이 더 나올 것이라고 밝혔다."
+      ],
+      "why": "활성 파라미터가 3B라 로컬에서 코딩·툴 보조용 모델로 돌려 볼 후보다.",
+      "howto": "Hugging Face 모델 카드에서 Qwen4-35B-A3B를 찾아 확인한다. 설치 방법은 원문 참고.",
+      "url": "https://cellcog.ai/blog/qwen4-35b-a3b/",
+      "source": "cellcog.ai, globalai.community"
+    },
+    {
+      "title": "MiniMax minimax-code: 비용·주의력 제약 아래서 쓰는 코딩 툴",
+      "category": "tools",
+      "score": 58,
+      "published": "2026-12-12",
+      "buzz": "GitHub Trending 오늘 +413★ (총 3.3k★) · 검색 확인",
+      "summary": [
+        "MiniMax-AI가 낸 코딩 도구로, 비용과 사용자 주의력 제약 안에서 성능을 내는 것을 목표로 한다고 소개된다.",
+        "트렌딩 목록의 설명 외에 세부 기능은 확인하지 못했다."
+      ],
+      "why": "Claude Code 대체·보조로 값싼 모델 기반 코딩 도구를 찾는 사람에게 후보다.",
+      "howto": "원문 참고.",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "Anthropic, 8월 리스크 보고서의 정렬·AI R&D 위험 평가 업데이트",
+      "category": "research",
+      "score": 52,
+      "published": "2026-12-10",
+      "buzz": "Anthropic 뉴스 최신 · 검색 확인",
+      "summary": [
+        "Anthropic 뉴스 페이지에 'Updating the alignment and AI R&D risk assessments from our August Risk Report'(12월 10일)가 올라왔다.",
+        "기존 8월 보고서는 2026년 7월 15일 기준 오정렬로 인한 치명적 피해 위험이 낮다고 결론 내렸고, 그 이유가 주로 모델의 한계 능력 때문이라고 METR은 평가했다.",
+        "이번 업데이트의 구체적인 내용은 확인하지 못했다."
+      ],
+      "why": "모델 안전 평가 동향을 파악하는 용도다. 당장 쓸 내용은 아니다.",
+      "howto": "원문 참고.",
+      "url": "https://www.anthropic.com/news",
+      "source": "Anthropic News"
+    }
+  ]
+}
