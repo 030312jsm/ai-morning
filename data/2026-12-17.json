@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-17",
+  "note": "오늘은 7일 이내 신규·미게재 소식을 확인할 수 있는 항목이 적어 5건만 실었습니다. 오래된 소식으로 채우지 않았습니다.",
+  "items": [
+    {
+      "title": "Claude Code v2.1.349: MCP 이벤트 구독, 서브에이전트 동시 실행 64개로 확대",
+      "category": "claude",
+      "score": 88,
+      "published": "2026-12-16",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "Claude Code v2.1.349가 12월 16일 배포됐다.",
+        "MCP 서버가 Claude Code로 이벤트를 푸시하는 구독 기능(Pro·Max·Ultra 옵트인 베타), Claude API 문서를 검색하는 내장 Claude Platform 플러그인, 웹 검색 모델을 고르는 CLAUDE_CODE_WEB_SEARCH_MODEL이 추가됐다.",
+        "서브에이전트 동시 실행 기본값이 20에서 64(메모리 4GB 이하는 32)로 늘고, 긴 sleep 명령은 백그라운드로 넘어간다.",
+        "샌드박스 셸 시작 파일이 빈 폴더에서 실행되어 프로젝트 전용 alias는 로드되지 않는다. 대신 settings의 env를 써야 한다."
+      ],
+      "why": "서브에이전트를 많이 돌리는 병렬 작업이 기본값만으로 빨라지고, 샌드박스 동작이 바뀌어 기존 alias 의존 워크플로를 점검해야 한다.",
+      "howto": "업데이트 후 동시 실행 수는 `export CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS=16`처럼 조절하고, 백그라운드 작업을 끄려면 `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1`을 설정한다.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "GitHub anthropics/claude-code"
+    },
+    {
+      "title": "Anthropic·Arm·HHMI, 에이전트가 물리 장치를 안전하게 조작하는 Model Hardware Standard 확장",
+      "category": "claude",
+      "score": 66,
+      "published": "2026-12-16",
+      "buzz": "Anthropic 공식 발표",
+      "summary": [
+        "Anthropic이 HHMI Janelia, Arm과 함께 AI 에이전트가 장치를 제어하는 규격 MHS를 센서·로봇 등으로 넓힌다고 발표했다.",
+        "MHS는 하나의 인터페이스로 여러 장치를 다루고 장치별 안전 한도를 두는 연구 프리뷰 사양이며, 단일 장치에서 대규모 장치군으로 확장됐다.",
+        "Infineon, NXP, Universal Robots, AWS(Strands Agents), Oracle이 참여·검토 중이고, 표준은 곧 오픈소스로 공개될 예정이다."
+      ],
+      "why": "아직 바로 쓸 단계는 아니지만, 에이전트가 로봇·센서를 다루는 흐름의 표준이 될 수 있어 미리 알아둘 만하다.",
+      "howto": "공개 전이라 설치 방법은 없다. 공식 발표 후속 안내를 기다린다.",
+      "url": "https://www.anthropic.com/news",
+      "source": "Anthropic News"
+    },
+    {
+      "title": "openai/plugins: Figma·Remotion·Notion 등 Codex 플러그인 예제 모음, 하루 600스타 급상승",
+      "category": "skills",
+      "score": 80,
+      "published": "2026-12-17",
+      "buzz": "GitHub 1만 스타, 트렌딩 +621",
+      "summary": [
+        "OpenAI가 Codex 플러그인 예제를 plugins/<이름>/ 구조로 모은 저장소가 GitHub 트렌딩에 올랐다.",
+        "figma(Code Connect), notion, remotion, build-web-apps, build-ios-apps, expo, netlify, google-slides 등이 들어 있고 각 플러그인은 .codex-plugin/plugin.json 매니페스트를 가진다.",
+        "README에는 설치 명령이 없고 마켓플레이스 파일 구조만 설명한다."
+      ],
+      "why": "Remotion·Figma 번들은 영상·웹앱 작업에 바로 참고되고, Codex 플러그인 작성법의 공식 예제로 쓸 수 있다.",
+      "howto": "저장소를 클론해 plugins/ 아래 원하는 폴더의 구조를 참고하고, 설치 절차는 원문 참고.",
+      "url": "https://github.com/openai/plugins",
+      "source": "GitHub"
+    },
+    {
+      "title": "claude-code-best-practice: 서브에이전트·훅·스킬·팁 84개를 정리한 7만 스타 저장소",
+      "category": "skills",
+      "score": 79,
+      "published": "2026-12-17",
+      "buzz": "GitHub 7.1만 스타, 트렌딩 +899",
+      "summary": [
+        "Claude Code 사용법을 개념표와 예제로 정리한 저장소가 트렌딩에 올랐다.",
+        "서브에이전트·커맨드·스킬·훅·MCP·플러그인·설정·메모리 가이드와 Auto Mode, Agent Teams, Routines, Worktrees 같은 신기능 설명이 있다.",
+        "프롬프트·CLAUDE.md·스킬 등 주제별 팁 약 84개와 Command → Agent → Skill 오케스트레이션 예제가 들어 있다."
+      ],
+      "why": "CLAUDE.md, 훅, 서브에이전트 구성을 한 곳에서 비교하며 내 프로젝트에 가져다 쓸 수 있다.",
+      "howto": "`git clone https://github.com/shanraisshan/claude-code-best-practice` 후 폴더에서 `claude`를 실행하고 `/weather-orchestrator`로 예제 흐름을 확인한다.",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "GitHub"
+    },
+    {
+      "title": "Horizon: Minecraft Java 26.3를 Rust로 다시 쓴 클라이언트·서버, 1만 4천 스타",
+      "category": "tools",
+      "score": 68,
+      "published": "2026-12-17",
+      "buzz": "GitHub 1.48만 스타, 트렌딩 +1,040",
+      "summary": [
+        "Minecraft Java Edition 26.3을 Rust로 처음부터 재구현해 기존 월드와 서버를 그대로 쓰게 하는 프로젝트다.",
+        "클라이언트, 모드 시스템, 전용 서버를 포함하고 Windows·macOS·Linux를 지원한다.",
+        "정품 Java Edition 26.3이 설치돼 있어야 하며 게임 파일은 그 설치본에서 만든다. 성능 수치는 프로젝트 자체 벤치마크다."
+      ],
+      "why": "마인크래프트 모드·서버 개발을 하는 입장에서 Rust 기반 모드 시스템이 새로운 선택지가 될 수 있다.",
+      "howto": "playhorizon.dev 또는 저장소 Releases에서 내려받고, 설치 가이드는 playhorizon.dev/docs/install을 따른다.",
+      "url": "https://github.com/horizon-rust/horizon",
+      "source": "GitHub"
+    }
+  ]
+}
