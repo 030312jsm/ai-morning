@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-18",
+  "note": "오늘은 확인 가능한 소식이 10건이라 있는 만큼만 실었습니다. 날짜를 확인하지 못한 저장소는 제외했습니다.",
+  "items": [
+    {
+      "title": "Claude Code v2.1.352: /code-review --stack, MCP 도구 파라미터 단위 권한 규칙",
+      "category": "claude",
+      "score": 90,
+      "published": "2026-12-17",
+      "buzz": "릴리스 · 최신 버전",
+      "summary": [
+        "`/code-review --stack`이 브랜치와 그 아래 쌓인 브랜치를 한 번에 리뷰하고, `--comment`와 쓰면 각 PR에 결과를 올린다.",
+        "settings 파일에서 `mcp__github__create_pull_request(repo:acme*)`처럼 MCP 도구 파라미터 단위로 deny/ask 규칙을 걸 수 있다. `/diff`는 여러 저장소 폴더에서도 동작한다.",
+        "`claude -p` 응답이 끝부분만 남던 문제와 `claude purge`가 비슷한 이름 프로젝트의 세션까지 지우던 버그를 고쳤다. 2027-01-05부터 프록시·사설 CA 환경의 유료 구독은 `/v1/messages` 경로를 쓴다."
+      ],
+      "why": "매일 쓰는 Claude Code의 리뷰·권한 설정이 바뀌므로 업데이트 전에 훑어볼 가치가 있다.",
+      "howto": "`claude update` 실행 후 `/code-review --stack`을 써 본다.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "source": "GitHub anthropics/claude-code"
+    },
+    {
+      "title": "Claude Desktop 'Quick write': 어디서나 말로 받아쓰기(베타)",
+      "category": "claude",
+      "score": 78,
+      "published": "2026-12-17",
+      "buzz": "Claude 변경 로그",
+      "summary": [
+        "Claude Desktop에서 다른 앱의 커서 위치에 음성을 바로 타이핑하는 베타 기능이다. macOS, Windows, Linux(X11)에서 쓰고 Free·Pro·Max·Ultra에 열려 있다.",
+        "기본값은 말 더듬이나 자기 수정을 정리해 입력한다.",
+        "관리 기기라면 관리자가 먼저 켜야 하고, macOS는 손쉬운 사용과 마이크 권한이 필요하다."
+      ],
+      "why": "Claude Code 프롬프트나 기획 메모를 말로 입력해 타이핑 시간을 줄일 수 있다.",
+      "howto": "Settings → Desktop app → Quick write에서 'Dictate anywhere'를 켠 뒤 Windows는 오른쪽 Ctrl을 누른 채 말한다. 원문 그대로 받으려면 'Clean up dictation'을 끈다.",
+      "url": "https://claude.com/changelog/dictate-with-quick-write",
+      "source": "Claude 변경 로그"
+    },
+    {
+      "title": "Claude API Rust SDK 공개 베타",
+      "category": "claude",
+      "score": 72,
+      "published": "2026-12-16",
+      "buzz": "Claude 변경 로그",
+      "summary": [
+        "Claude API용 Rust SDK가 공개 베타로 나왔다. 타입이 있는 요청·응답, 스트리밍, 구조화 출력, 재시도, 페이지네이션, OpenTelemetry 트레이싱을 지원한다.",
+        "Claude API, Bedrock, Google Cloud, Microsoft Foundry에서 쓸 수 있다.",
+        "1.0 이전이라 마이너 버전에서 호환성이 깨질 수 있다."
+      ],
+      "why": "Rust로 만드는 도구나 게임 서버에 Claude를 직접 붙일 수 있다.",
+      "howto": "`cargo add anthropic`",
+      "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "source": "Claude 변경 로그"
+    },
+    {
+      "title": "Anthropic·Arm·HHMI, AI 에이전트가 장비를 조작하는 Model Hardware Standard 확장",
+      "category": "claude",
+      "score": 62,
+      "published": "2026-12-16",
+      "buzz": "Anthropic 뉴스",
+      "summary": [
+        "MHS는 AI 에이전트가 물리 장비를 안전하게 조작하게 하는 사양으로, 현재 연구 프리뷰다. Arm이 네트워크 기능 개발에 참여해 단일 장비에서 대규모 장비군까지 확장했다.",
+        "Infineon, NXP, Universal Robots, AWS(Strands Agents), Oracle이 채택했거나 검토 중이다.",
+        "Anthropic, Arm, HHMI Janelia가 표준을 오픈소스로 공개할 계획이지만 세부 내용은 아직 없다."
+      ],
+      "why": "하드웨어·로봇 제어를 에이전트로 다루는 흐름을 미리 볼 수 있다.",
+      "howto": "원문 참고",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic"
+    },
+    {
+      "title": "Anthropic 'Claude Conjectures': Claude 에이전트가 찾은 생물학 가설 수백 건 공개",
+      "category": "research",
+      "score": 70,
+      "published": "2026-12-17",
+      "buzz": "Anthropic 뉴스",
+      "summary": [
+        "Claude 에이전트 팀이 약 2개월간 공개 유전체·단백질 구조 데이터를 탐색해 수만 건의 후보를 만들었고, 그중 수백 건을 사람이 다듬어 conjectures.claude.com에 공개했다.",
+        "예비 실험 증거가 나온 가설이 4건이고, 기술 논문, 데이터베이스 커넥터(mgdb), 단백질 정렬 도구 VIA-align도 함께 나왔다. 연구비는 건당 현금 12만 달러와 Claude 크레딧 10만 달러다.",
+        "지원 자격은 학술·비영리 기관 소속이고 Claude Enterprise 또는 Team 플랜 이용자다."
+      ],
+      "why": "에이전트가 대규모 데이터에서 발견을 만드는 방식의 최신 사례다.",
+      "howto": "원문 참고",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic"
+    },
+    {
+      "title": "Claude 계정으로 플러그인 로그인(베타): Supabase·Vercel·Netlify·Runway 등 지원",
+      "category": "skills",
+      "score": 80,
+      "published": "2026-12-16",
+      "buzz": "Claude 변경 로그",
+      "summary": [
+        "플러그인을 추가할 때 Claude 계정으로 가입·로그인하는 베타 기능이다. 계정 생성과 로그인에만 적용된다.",
+        "Supabase, Vercel, Netlify, Sentry, Descript, Runway, HyperFrames, Webflow, WordPress.com 등이 지원 목록에 있고 HubSpot·Plaud는 예정이다.",
+        "Free·Pro·Max·Ultra·Team 플랜에서 쓸 수 있다."
+      ],
+      "why": "웹앱 배포·DB·영상 도구 플러그인을 계정 하나로 연결해 설정 시간이 줄어든다.",
+      "howto": "플러그인을 추가할 때 'Claude 계정으로 로그인'을 선택한다. 개발자는 Console에서 앱을 만든 뒤 sign-in-with-claude 문서를 따른다.",
+      "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "source": "Claude 변경 로그"
+    },
+    {
+      "title": "google-gemini/gemini-skills: Gemini API·Live API·영상 생성용 에이전트 스킬 모음",
+      "category": "skills",
+      "score": 76,
+      "published": "2026-12-17",
+      "buzz": "GitHub Trending 오늘 +242 · 스타 5.9k",
+      "summary": [
+        "Gemini API, SDK, 에이전트 상호작용을 코딩 에이전트가 올바르게 쓰도록 돕는 스킬 모음이다.",
+        "일반 앱 개발, Gemini CLI, 임베딩 RAG, Live API 앱, 영상 생성, 3D 월드 시뮬레이션 영역을 다룬다.",
+        "Vercel `skills` CLI로 설치한다. 스킬마다 개별 설치한다."
+      ],
+      "why": "Claude Code나 Codex에 Gemini 연동 앱을 만들게 할 때 정확한 API 사용법을 넣어 준다.",
+      "howto": "`npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "obra/superpowers v7.1.0: 브레인스토밍·워크트리·브랜치 마무리 개선",
+      "category": "skills",
+      "score": 74,
+      "published": "2026-12-12",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "브레인스토밍이 뻔한 질문을 줄이고 이해한 내용을 먼저 말해 준다. 작은 수정은 설계 문서와 계획을 건너뛴다.",
+        "워크트리가 로컬 커밋을 포함하는지 확인하고, main에서는 새 브랜치를 만든다. 브랜치 마무리 때는 위험한 미커밋 파일을 보여 주고 삭제 전에 묻는다.",
+        "macOS 훅 시작 멈춤과 Windows의 LF 줄바꿈 문제를 고쳤다."
+      ],
+      "why": "Windows·Claude Code 환경에서 계획→구현→마무리 워크플로를 안정시키는 업데이트다.",
+      "howto": "플러그인을 업데이트한다. 처음이라면 README의 설치 명령을 따른다.",
+      "url": "https://github.com/obra/superpowers/releases/tag/v7.1.0",
+      "source": "GitHub obra/superpowers"
+    },
+    {
+      "title": "Codex 0.178.0: GPT-6.3 Astra 기본 모델, /goal·/persistent, Windows Cloud 채팅",
+      "category": "tools",
+      "score": 73,
+      "published": "2026-12-15",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "모델을 지정하지 않은 새 채팅은 자격이 되는 계정에서 GPT-6.3 Astra를 기본으로 쓴다. TUI에 `/goal`과 `/persistent`가 생겼다.",
+        "Windows에서 Cloud 채팅이 되고, `/status`가 월 사용액을 보여 주며 70%와 85%에서 경고한다.",
+        "채팅을 전환·재개·포크해도 권한과 작업 폴더가 유지되고, 로컬 MCP 서버가 남긴 자식 프로세스를 정리한다."
+      ],
+      "why": "Windows에서 Codex를 쓴다면 Cloud 채팅과 사용액 경고가 바로 유용하다.",
+      "howto": "Codex를 최신 버전으로 업데이트한 뒤 `/goal`과 `/status`를 써 본다.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "source": "GitHub openai/codex"
+    },
+    {
+      "title": "PixVerse V7 공개: Artificial Analysis 텍스트→영상 1위",
+      "category": "creative",
+      "score": 77,
+      "published": "2026-12-15",
+      "buzz": "Artificial Analysis T2V 1위 · 검색 확인",
+      "summary": [
+        "PixVerse가 V7을 공개했고 Artificial Analysis 사람 선호 투표에서 텍스트→영상 1위(1209 Elo), 이미지→영상은 공동 1위를 주장한다.",
+        "웹·모바일 앱, API, 일부 영상 제작 플랫폼에서 쓸 수 있다.",
+        "이미지→영상 순위는 출처마다 달라 한 곳은 2위로 전한다. 대사·립싱크 항목은 10위다. 속도·비용 수치는 회사 주장이다."
+      ],
+      "why": "영상 제작 시 컨셉 클립과 모션그래픽 소스를 빠르게 만드는 후보 모델이다.",
+      "howto": "PixVerse 웹이나 API에서 V7을 선택한다. 무료 출력은 540p이고 워터마크가 붙는다는 보도가 있다.",
+      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "source": "PixVerse, AlphaSignal"
+    }
+  ]
+}
