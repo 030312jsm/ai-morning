@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-19",
+  "note": "오늘은 새로 확인된 소식이 5건뿐이라 있는 만큼만 실었습니다. 이미 실은 소식과 날짜·출처를 확인하지 못한 소식은 제외했습니다.",
+  "items": [
+    {
+      "title": "Claude Code v2.1.353: MCP 서버 스킬 정식 지원, ctrl+x d 거부 단축키",
+      "category": "claude",
+      "score": 91,
+      "published": "2026-12-18",
+      "buzz": "릴리스 · 최신 버전",
+      "summary": [
+        "MCP 서버가 제공하는 스킬이 정식(GA) 기능이 됐다. `claude -p --output-format json`에는 이전 턴 답변을 담는 `earlier_results`가 추가됐다.",
+        "`ctrl+x d`로 막힌 사이트·명령을 거부하고 다음으로 넘어갈 수 있고, auto mode가 `permissions.deny` 규칙을 Claude에게 보여줘 차단당하는 일이 줄어든다.",
+        "`disableAllHooks` 등 일부 설정이 프로젝트 `.claude/settings.json`보다 사용자 설정을 우선한다. Claude Opus 4.1은 Bedrock에서 2027-01-08 종료되며 `/model`에서 경고가 뜬다."
+      ],
+      "why": "매일 쓰는 Claude Code의 훅·권한·MCP 동작이 바뀌므로 업데이트 전에 변경점을 알아둬야 한다.",
+      "howto": "`claude update` 실행 후 `claude doctor`로 설정 경고를 확인한다.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "source": "GitHub anthropics/claude-code"
+    },
+    {
+      "title": "MCP 공식 servers v2.9.0: filesystem·git 보안 수정, delete_file·git_diff_summary 추가",
+      "category": "skills",
+      "score": 82,
+      "published": "2026-12-18",
+      "buzz": "릴리스 · 최신 버전",
+      "summary": [
+        "filesystem 2.5.0은 `read_text_file`의 `head`/`tail`이 파일 크기에 비례해 동작하도록 고쳐 CPU 고착 문제를 해결했다. git 서버는 `ext::` 원격의 자격 증명을 가린다.",
+        "filesystem에 `delete_file`·`delete_directory`, git에 읽기 전용 `git_diff_summary` 도구가, time 서버에는 초 단위·source-date 옵션이 추가됐다.",
+        "TypeScript 서버가 2.x 시맨틱 버전으로 바뀌어, 예전 날짜 버전(2025.x, 2026.x)을 쓰는 경우 새 버전을 명시해 설치해야 한다."
+      ],
+      "why": "Claude Code에 붙여 쓰는 기본 MCP 서버들의 보안 패치라 쓰고 있다면 바로 올려야 한다.",
+      "howto": "`npx -y @modelcontextprotocol/server-filesystem@latest`처럼 버전을 명시해 갱신한다. 패키지별 이름은 원문 참고.",
+      "url": "https://github.com/modelcontextprotocol/servers/releases",
+      "source": "GitHub modelcontextprotocol/servers"
+    },
+    {
+      "title": "Cinetic v3: 코딩 에이전트로 런치 영상·모션그래픽을 만드는 스킬",
+      "category": "creative",
+      "score": 85,
+      "published": "2026-12-18",
+      "buzz": "GitHub 3.9k 스타 · 트렌딩 하루 +768",
+      "summary": [
+        "브리프만 주면 에이전트가 스크립트 작성, 아트워크 애니메이션, 음악에 맞춘 컷, 내보내기 검수까지 진행하고 완성 영상과 편집 가능한 소스 코드를 돌려준다.",
+        "Claude Code·Codex 플러그인과 `npx skills` 독립 스킬로 모두 설치할 수 있다.",
+        "로컬 렌더링에 Python 3.10+, FFmpeg, numpy·skia-python 등이 필요하다."
+      ],
+      "why": "모션그래픽 과제를 코드 기반으로 빠르게 시안 내거나 데모 영상을 만들 때 After Effects 작업의 보조로 쓸 만하다.",
+      "howto": "Claude Code에서 `/plugin marketplace add Leonxlnx/cinetic` 후 `/plugin install cinetic@cinetic`. Codex는 `codex plugin marketplace add Leonxlnx/cinetic`.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "GitHub Leonxlnx/cinetic"
+    },
+    {
+      "title": "Codex 0.179.0: 사이드바 숨김 단축키, 샌드박스 재시도 별도 승인, WSL 이미지 붙여넣기 수정",
+      "category": "tools",
+      "score": 74,
+      "published": "2026-12-17",
+      "buzz": "릴리스 · 최신 버전",
+      "summary": [
+        "TUI에 사이드바 두 개를 한 번에 숨기는 단축키, 대화 복사용 Vim식 이동, 클라우드 작업 고정 기능이 들어갔다.",
+        "샌드박스 밖 재시도는 이제 별도 승인이 필요하고, 일시적 HTTP 시작 실패 뒤에도 MCP 도구가 다음 턴에 복구된다.",
+        "WSL 클립보드 PNG 붙여넣기가 고쳐졌고 HTTP 연결 재사용으로 시작 부담이 줄었다. 이후 0.180.0 알파가 이미 나왔다."
+      ],
+      "why": "Windows에서 WSL로 Codex를 쓴다면 이미지 붙여넣기 수정이 바로 체감된다.",
+      "howto": "Codex CLI를 최신 버전으로 업데이트한다. 자세한 변경점은 원문 참고.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "source": "GitHub openai/codex"
+    },
+    {
+      "title": "OpenAI Skydive: 음성으로 Mac 데스크톱을 실시간 조작하는 ChatGPT 기능",
+      "category": "tools",
+      "score": 66,
+      "published": "2026-12-15",
+      "buzz": "다수 매체 보도 · 검색 확인",
+      "summary": [
+        "ChatGPT 데스크톱 앱(macOS)에서 말이나 텍스트로 지시하면 화면을 보고 클릭·입력하며 앱 사이를 오가고, 작업 도중 지시를 바꿀 수 있다.",
+        "스크린샷 반복 대신 연속 영상 피드를 쓰며, OpenAI는 이전 컴퓨터 사용 기술보다 크게 빠르다고 주장한다(수치는 매체마다 달라 미검증).",
+        "현재 EEA·영국·스위스를 제외한 Pro 사용자와 전 세계 Business Premium에 제공되고 Windows 버전은 개발 중이라고 보도됐다."
+      ],
+      "why": "컴퓨터 제어형 에이전트의 방향을 보여주지만 당장은 Mac 전용이라 Windows 개발자는 참고 정도로 보면 된다.",
+      "howto": "원문 참고.",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+      "source": "Help Net Security"
+    }
+  ]
+}
