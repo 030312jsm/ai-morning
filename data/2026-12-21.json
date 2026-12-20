@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-21",
+  "note": "오늘은 날짜가 확인된 새 소식이 적어 13건만 실었다. GitHub 항목은 트렌딩·토픽 최신 업데이트 기준이라 게시일 칸에는 급상승을 확인한 날짜를 썼다.",
+  "items": [
+    {
+      "title": "MCP 서버가 스킬을 함께 전달하는 기능이 정식 출시",
+      "category": "skills",
+      "score": 90,
+      "published": "2026-12-18",
+      "buzz": "Claude 체인지로그 · 12/18",
+      "summary": [
+        "MCP 서버가 도구(tools)와 함께 스킬(작업 요령 지침)까지 Claude에 내려줄 수 있는 기능이 베타를 벗어나 정식 출시됐다.",
+        "Pro·Max·Ultra 플랜은 기본으로 켜져 있어 MCP 서버만 연결하면 된다.",
+        "Team·Enterprise는 기본 꺼짐이며, 2027년 1월 21일부터 자격이 되는 구성원에게 기본으로 켜진다."
+      ],
+      "why": "Godot·웹앱용 MCP 서버를 쓸 때 서버가 사용법 스킬까지 같이 주므로 CLAUDE.md에 설명을 따로 적을 필요가 줄어든다.",
+      "howto": "개인 플랜은 설정 변경 없이 MCP 서버를 연결하면 적용된다. 자세한 방법은 code.claude.com/docs/en/mcp의 'use skills from MCP servers' 참고.",
+      "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+      "source": "Claude 체인지로그"
+    },
+    {
+      "title": "Claude Code 12/14~18 업데이트: /desktop·/diff 탭·/code-review --stack",
+      "category": "claude",
+      "score": 86,
+      "published": "2026-12-19",
+      "buzz": "Claude 체인지로그 · v2.1.352~353",
+      "summary": [
+        "/desktop이 현재 세션을 Claude Desktop으로 복사하고, /diff는 /add-dir로 추가한 저장소까지 저장소별 탭으로 보여준다.",
+        "/code-review --stack은 스택으로 쌓은 브랜치를 함께 리뷰해 브랜치별로 묶어 보여주고, --comment를 붙이면 각 PR에 코멘트를 단다.",
+        "v2.1.353에서 Ghostty·kitty 전체화면 이미지 썸네일, ctrl+x d 거부 단축키가 추가됐다. 해당 설정 파일의 MCP 도구 인자 단위 deny/ask 규칙도 가능해졌다."
+      ],
+      "why": "여러 저장소를 오가는 1인 개발에서 /diff 탭과 스택 리뷰가 바로 쓸모 있다.",
+      "howto": "claude 를 최신으로 업데이트한 뒤 세션에서 /diff, /desktop, /code-review --stack 을 입력한다.",
+      "url": "https://claude.com/changelog/also-shipped-december-14-2026",
+      "source": "Claude 체인지로그"
+    },
+    {
+      "title": "Meta, 영상 생성 Muse Video 2·이미지 Muse Image 2 공개",
+      "category": "creative",
+      "score": 84,
+      "published": "2026-12-16",
+      "buzz": "검색 결과 다수 보도 · 검색 확인",
+      "summary": [
+        "Meta가 12월 16일 Muse Video 2와 Muse Image 2를 Muse 앱과 Meta API에 순차 출시했다.",
+        "Muse Video 2는 4~30초 길이, 720p, 소리가 동기화된 영상을 6가지 화면비로 만들고 참조 이미지를 쓸 수 있다.",
+        "API 모델명은 muse-video-2.0이며 가격은 초당 $0.08로 보도됐다. 벤치마크는 공개되지 않았다."
+      ],
+      "why": "모션그래픽 소스·시안용 AI 영상을 API로 뽑을 수 있는 새 선택지다.",
+      "howto": "원문 참고 (Meta Model API의 muse-video-2.0 또는 Muse 앱).",
+      "url": "https://www.digit.in/news/general/meta-launches-muse-image-2-and-video-2-ai-models-30-second-videos-to-improved-realism-check-all-enhancements.html",
+      "source": "Digit"
+    },
+    {
+      "title": "Claude Motion 정식 출시: 차트·텍스트·도형을 코드로 애니메이션",
+      "category": "creative",
+      "score": 80,
+      "published": "2026-12-17",
+      "buzz": "Claude 체인지로그 · Team·Enterprise",
+      "summary": [
+        "Claude Motion이 베타를 끝내고 정식 출시됐다. 차트, 텍스트, 도형, 이미지를 애니메이션으로 만든다.",
+        "Claude가 애니메이션을 코드로 작성하므로 단어·숫자·타이밍을 직접 고칠 수 있다.",
+        "Team·Enterprise 플랜 전용이며, Enterprise는 1월 6일부터 조건이 되는 조직에 기본 켜짐."
+      ],
+      "why": "AE 작업 전 모션 시안을 빠르게 뽑는 용도로 참고할 만하다. 개인 플랜에서는 못 쓰는 점이 한계다.",
+      "howto": "시작 가이드는 support.claude.com/en/articles/17454997 의 'get started with Claude Motion' 참고.",
+      "url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+      "source": "Claude 체인지로그"
+    },
+    {
+      "title": "Magnitude: 큰 모델을 GPU·RAM·SSD에 나눠 일반 PC에서 돌리는 추론 엔진",
+      "category": "tools",
+      "score": 78,
+      "published": "2026-12-20",
+      "buzz": "GitHub 주간 트렌딩 +4,755★ · 23.4k★",
+      "summary": [
+        "대형 오픈 모델의 가중치를 GPU, RAM, SSD에 나눠 올려 보통 Mac·PC에서도 돌리는 오픈소스(Apache 2.0) 추론 엔진이다.",
+        "Pi, OpenCode, Codex 같은 에이전트와 한 번에 연결되며 내 하드웨어를 진단해 맞는 모델을 추천한다.",
+        "GPU VRAM이 모델의 활성 전문가 수만큼은 되어야 하고 빠른 NVMe가 도움이 된다."
+      ],
+      "why": "로컬 코딩 에이전트를 돌려 보고 싶은 Windows·Mac 사용자에게 설치형 앱이 편하다.",
+      "howto": "데스크톱 설치 파일을 받거나 CLI는 curl -fsSL https://magnitude.dev/install.sh | sh (Windows는 irm https://magnitude.dev/install.ps1 | iex).",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub"
+    },
+    {
+      "title": "knolo-core: 에이전트끼리 지식을 주고받는 로컬 우선 프레임워크 + MCP 서버",
+      "category": "skills",
+      "score": 76,
+      "published": "2026-12-20",
+      "buzz": "GitHub 트렌딩 +326★ · 760★",
+      "summary": [
+        "지식을 이식 가능한 'Knowledge Image'로 묶어 다이제스트로 고정하고, 쓴 내용을 기록하는 Apache-2.0 프레임워크다.",
+        "벡터 DB 없이 로컬에서 동작하며, 읽기 전용 stdio MCP 서버(@knolo/mcp)를 제공한다.",
+        "모델을 호출하거나 에이전트를 실행하지는 않는다."
+      ],
+      "why": "프로젝트 문서나 규칙을 Claude Code에 MCP로 붙여 주고 싶을 때 쓸 수 있다.",
+      "howto": "claude mcp add knolo -- npx -y @knolo/mcp@0.2.5 --config /절대경로/knolo-mcp.json  (CLI: npm install -g @knolo/cli).",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source": "GitHub"
+    },
+    {
+      "title": "ds4: DeepSeek V4를 로컬에서 돌리는 추론 엔진(antirez)",
+      "category": "tools",
+      "score": 72,
+      "published": "2026-12-20",
+      "buzz": "GitHub 일간 트렌딩 +202★ · 25.0k★",
+      "summary": [
+        "DeepSeek V4 Flash·PRO와 GLM, Qwen 등을 소비자 하드웨어에서 돌리는 로컬 추론 엔진이며 베타 품질이다.",
+        "자체 GGUF만 지원한다. Metal(Mac 96GB 이상 권장), NVIDIA CUDA(DGX Spark 중심), ROCm(Strix Halo)을 지원한다.",
+        "CLI, 전용 코딩 에이전트(ds4-agent), HTTP 서버(기본 127.0.0.1:8000)를 제공한다."
+      ],
+      "why": "고사양 Mac·GPU가 있으면 API 비용 없이 로컬 모델로 코딩 에이전트를 실험할 수 있다.",
+      "howto": "저장소를 받아 make(Mac) 또는 make cuda-generic 으로 빌드 → ./download_model.sh ds4f-q2 → ./ds4-server --ctx 32768.",
+      "url": "https://github.com/antirez/ds4",
+      "source": "GitHub"
+    },
+    {
+      "title": "Google GNM Head: 3D 인간 머리 파라메트릭 모델 오픈소스",
+      "category": "creative",
+      "score": 70,
+      "published": "2026-12-17",
+      "buzz": "GitHub 일간 트렌딩 +1,241★ · 4.1k★",
+      "summary": [
+        "표정·머리 자세·정체성을 조절하는 3D 머리 모델로 눈동자·치아·혀까지 포함한다. Apache 2.0.",
+        "NumPy·JAX·PyTorch·TensorFlow를 지원하고, GNM Prediction으로 사진·영상에서 3D 메시를 추정한다.",
+        "Python 3.12 이상이 필요하고 렌더링은 Mitsuba(LLVM)에 의존한다."
+      ],
+      "why": "얼굴 트래킹·Live2D·3D 캐릭터 리깅 실험의 출발점으로 쓸 수 있다.",
+      "howto": "git clone https://github.com/google/gnm.git && cd gnm && pip install -e \".[all]\"",
+      "url": "https://github.com/google/GNM",
+      "source": "GitHub"
+    },
+    {
+      "title": "codemem: Claude Code·Codex·OpenCode가 공유하는 로컬 영속 메모리",
+      "category": "skills",
+      "score": 68,
+      "published": "2026-12-20",
+      "buzz": "GitHub 토픽 최신 업데이트 · 88★",
+      "summary": [
+        "결정 사항, 막다른 길, 저장소 함정을 세션 간에 기억해 다음 프롬프트에 자동 주입하는 플러그인이다.",
+        "SQLite 로컬 저장, 키워드+벡터 하이브리드 검색, 웹 뷰어를 제공한다.",
+        "관찰 처리에는 설정한 모델 공급자를 쓰므로 비용이 들 수 있다."
+      ],
+      "why": "프로젝트가 길어질수록 같은 실수를 되풀이하지 않게 해 준다.",
+      "howto": "Claude Code에서 /plugin marketplace add kunickiaj/codemem 후 /plugin install codemem, 재시작.",
+      "url": "https://github.com/kunickiaj/codemem",
+      "source": "GitHub"
+    },
+    {
+      "title": "VoiceStudio: 음성 복제·더빙·받아쓰기를 로컬로 하는 ElevenLabs 대안",
+      "category": "creative",
+      "score": 66,
+      "published": "2026-12-20",
+      "buzz": "GitHub 일간 트렌딩 +656★",
+      "summary": [
+        "음성 복제, 텍스트로 목소리 설계, 영상 더빙, 받아쓰기, 오디오북 제작을 기기 안에서 처리하는 앱이다. 앱 라이선스는 AGPL-3.0.",
+        "로컬 API와 MCP 지원, 모델 관리자를 제공한다.",
+        "기본 OmniVoice 가중치는 비상업(CC-BY-NC)이라 상업 영상에는 라이선스 확인이 필요하다."
+      ],
+      "why": "영상 작업의 임시 내레이션·더빙을 무료로 로컬에서 만들어 볼 수 있다.",
+      "howto": "Windows PowerShell: irm https://voicestudio.sh/install.ps1 | iex  (macOS/Linux: curl -fsSL https://voicestudio.sh/install | sh).",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "source": "GitHub"
+    },
+    {
+      "title": "Harness²: 모델은 두고 프롬프트·스킬·메모리를 스스로 개선하는 Google Research 프레임워크",
+      "category": "research",
+      "score": 64,
+      "published": "2026-12-20",
+      "buzz": "GitHub 일간 트렌딩 +357★ · 30.8k★",
+      "summary": [
+        "가중치를 고정한 채 시스템 프롬프트, 가드레일, 메모리, 도구 안내, 서브에이전트, 스킬 등 8개 요소를 Propose–Probe–Compose 루프로 개선한다.",
+        "논문은 arXiv 2610.14224이며 벤치마크에서 최대 11.5점 향상을 보고했다.",
+        "Linux·Python 3.12·uv가 필요하고 모델 연동 벤치마크는 Vertex AI 설정이 필요하다."
+      ],
+      "why": "내 CLAUDE.md·스킬을 자동으로 다듬는 방향의 연구 흐름을 파악하는 데 도움이 된다.",
+      "howto": "uv venv --python 3.12 .venv && source .venv/bin/activate && uv pip install -e '.[render]' && harness2-demo --output runs/demo --k 2",
+      "url": "https://github.com/google-research/harness2",
+      "source": "GitHub · arXiv"
+    },
+    {
+      "title": "Claude 데스크톱 'Quick write': 어느 앱에서든 음성 받아쓰기(베타)",
+      "category": "claude",
+      "score": 62,
+      "published": "2026-12-17",
+      "buzz": "Claude 체인지로그 · 무료 포함 전 플랜",
+      "summary": [
+        "Claude Desktop에서 다른 앱의 커서 위치에 음성으로 받아쓰는 베타 기능이다. macOS, Windows, Linux(X11)를 지원한다.",
+        "기본으로 말버릇 등을 정리하며, 끄면 말한 그대로 입력한다.",
+        "관리 기기에서는 관리자가 먼저 켜야 한다."
+      ],
+      "why": "프롬프트나 커밋 메시지를 말로 입력해 작업 속도를 높일 수 있다.",
+      "howto": "설정 > Desktop app > Quick write > 'Dictate anywhere' 켜기 후 오른쪽 Ctrl(macOS는 오른쪽 Command)을 누른 채 말하기.",
+      "url": "https://claude.com/changelog/dictate-with-quick-write",
+      "source": "Claude 체인지로그"
+    },
+    {
+      "title": "loadout: 프로젝트마다 쓸 스킬·플러그인·MCP를 고르고 컨텍스트 비용을 보여주는 도구",
+      "category": "skills",
+      "score": 58,
+      "published": "2026-12-20",
+      "buzz": "GitHub 토픽 최신 업데이트 · 신규 저장소",
+      "summary": [
+        "Claude Code, Codex, Antigravity에서 프로젝트별로 어떤 스킬·플러그인·MCP를 켤지 고르고 각 항목의 컨텍스트 토큰 비용을 추정해 보여준다.",
+        "로컬에서만 동작하며 의존성이 없고, 바꾸기 전에 설정 파일 백업을 만든다. MIT.",
+        "토큰 비용은 이름·설명 기준으로 글자 4개당 1토큰으로 어림한 추정치다."
+      ],
+      "why": "스킬을 많이 깔아 컨텍스트가 낭비되는 문제를 눈으로 확인하고 프로젝트별로 정리할 수 있다.",
+      "howto": "npx github:uditaswal/loadout  (먼저 node bin/loadout.js --demo 로 설정을 건드리지 않고 체험 가능, Node.js 20 이상).",
+      "url": "https://github.com/uditaswal/loadout",
+      "source": "GitHub"
+    }
+  ]
+}
