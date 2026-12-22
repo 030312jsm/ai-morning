@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-23",
+  "note": "날짜가 확인되고 어제 이전에 싣지 않은 소식이 적어 7건만 실었다. 일부 항목은 검색 결과로만 확인했다.",
+  "items": [
+    {
+      "title": "After Effects를 Claude Code로 조작하는 오픈소스 'AE Motion' MCP (도구 79개)",
+      "category": "skills",
+      "score": 93,
+      "published": "2026-12-22",
+      "buzz": "GitHub 25★ · 12/22 릴리스 2.28.x 연속 갱신",
+      "summary": [
+        "Claude가 실행 중인 After Effects 프로젝트에서 모션그래픽을 만들고 애니메이션·미리보기·렌더까지 하게 해주는 MIT 라이선스 MCP 서버다.",
+        "컴포지션·레이어·키프레임·마스크·이펙트·텍스트, 스프링·텍스트 리빌 같은 프리셋 모션, 3D 카메라·라이트, 비트 동기 오디오 등 79개 도구를 제공한다.",
+        "After Effects 2022 이상(macOS/Windows)과 Claude Code 또는 Claude Desktop이 필요하고, AE 설정에서 스크립트의 파일 쓰기·네트워크 접근을 허용해야 한다. 별 수는 아직 적은 초기 프로젝트다."
+      ],
+      "why": "영상학과 모션그래픽 작업을 말로 지시해 초안을 뽑을 수 있어 가장 바로 써볼 만하다.",
+      "howto": "Claude Code에 \"Install the After Effects MCP server from https://github.com/dha-aa/ae-motion. Follow its INSTALL.md.\"라고 붙여넣거나, git clone 후 `node scripts/update.ts`, 이어서 `node scripts/check.ts --ae`로 확인한다. AE에서 'AE Motion MCP' 패널을 연다.",
+      "url": "https://github.com/dha-aa/ae-motion",
+      "source": "GitHub"
+    },
+    {
+      "title": "anthropics/skills의 claude-api 스킬이 Opus 5.6·Sonnet 5.6 기준으로 갱신",
+      "category": "skills",
+      "score": 86,
+      "published": "2026-12-22",
+      "buzz": "GitHub 210.9k★ · 12/22 커밋",
+      "summary": [
+        "Anthropic 공식 스킬 저장소가 claude-api 스킬을 Claude Opus 5.6, Sonnet 5.6, 비동기 도구, 새 SDK 가이드까지 반영해 업데이트했다.",
+        "저장소에는 docx·pdf·pptx·xlsx 문서 스킬, 스킬 템플릿, Agent Skills 사양이 함께 들어 있다.",
+        "어떤 파일이 바뀌었는지 상세 diff는 커밋 기록에서 확인해야 한다."
+      ],
+      "why": "Claude API를 쓰는 웹앱을 만들 때 최신 모델 ID와 SDK 사용법을 Claude Code가 바로 참고하게 만들 수 있다.",
+      "howto": "`/plugin marketplace add anthropics/skills`로 마켓플레이스를 등록한 뒤 필요한 스킬 묶음을 설치한다.",
+      "url": "https://github.com/anthropics/skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "Roblox Studio를 Claude Code로 조작하는 WEPPY Roblox MCP (v2.23.4)",
+      "category": "skills",
+      "score": 84,
+      "published": "2026-12-20",
+      "buzz": "GitHub 96★ · 12/20 하루 새 v2.23.2~2.23.4 릴리스",
+      "summary": [
+        "Roblox Studio 안에서 인스턴스·스크립트·속성·지형·조명을 AI가 만들고 수정하게 하는 MCP 서버와 플러그인이다.",
+        "Luau 문법 검증, 자동 플레이테스트 제어, UI 제작, 이미지 에셋 생성·업로드, 로컬 미러와의 양방향 동기화, 최대 5개 Studio 창 동시 작업을 지원한다.",
+        "Node.js 22 이상과 Roblox Studio가 필요하고 아직 별 96개의 작은 프로젝트다."
+      ],
+      "why": "로블록스 게임을 Claude Code에 맡겨 스크립트 작성부터 테스트까지 돌려볼 수 있다.",
+      "howto": "`claude plugin marketplace add hope1026/weppy-roblox-mcp --scope user` 후 `claude plugin install weppy-roblox-ai-toolkit@hope1026-roblox-mcp --scope user`. MCP 서버만 쓰려면 `npx -y @weppy/roblox-mcp@latest`.",
+      "url": "https://github.com/hope1026/weppy-roblox-mcp",
+      "source": "GitHub"
+    },
+    {
+      "title": "mattpocock/skills, wayfinder 스킬 연달아 개선",
+      "category": "skills",
+      "score": 78,
+      "published": "2026-12-18",
+      "buzz": "GitHub 커밋 12/16~12/18 · 검색 확인",
+      "summary": [
+        "Matt Pocock의 스킬 저장소가 12월 16일~18일 사이 wayfinder 관련 규칙을 계속 손봤다(지도에 '미정' 항목이 비어야 완료, 리서치 티켓이 심문(grilling) 티켓을 항상 막음 등).",
+        "설치 마법사가 .env 값을 읽지 못할 때 값을 지우는 대신 다시 묻도록 고쳤고, setup 스킬의 심볼릭 링크 줄도 제거했다.",
+        "각 스킬의 세부 사용법은 저장소 README를 봐야 한다."
+      ],
+      "why": "계획→구현을 스킬로 나누는 작업 흐름의 실제 예시로, 내 CLAUDE.md·스킬을 다듬을 때 참고할 수 있다.",
+      "howto": "원문 참고 (저장소 README의 setup 안내를 따른다).",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "Claude 체인지로그 12/21~22: Projects끼리 메시지, 어드바이저 1월 종료, Duet 모델 선택",
+      "category": "claude",
+      "score": 82,
+      "published": "2026-12-22",
+      "buzz": "Claude 체인지로그 · 12/21~12/22",
+      "summary": [
+        "12월 22일부터 한 Project가 다른 Project에 메시지를 보낼 수 있다(Pro·Max·Ultra 베타).",
+        "Claude Code의 실험 기능 advisor는 2027년 1월 5일부터 Anthropic API·앱에서 꺼지며, 당분간 환경 변수로 다시 켤 수 있다.",
+        "12월 21일에는 Claude Duet에서 모델과 노력 수준을 고를 수 있게 됐고, 'Claude 3D Builds'가 베타로 공개됐다(물체를 설명하면 3D 모델을 설계·수정·테스트)."
+      ],
+      "why": "advisor를 쓰고 있다면 1월 5일 전에 대비해야 하고, 3D Builds는 게임 에셋 초안에 시험해 볼 만하다.",
+      "howto": "각 항목은 체인지로그 원문 참고 (advisor 재활성화 환경 변수 이름은 원문에 안내).",
+      "url": "https://claude.com/changelog",
+      "source": "Claude 체인지로그"
+    },
+    {
+      "title": "Meta, 30B 오픈웨이트 'Muse Glimmer 1.5' 공개 — Apache 2.0, 게이밍 GPU 한 장",
+      "category": "tools",
+      "score": 88,
+      "published": "2026-12-18",
+      "buzz": "여러 매체 보도 · 검색 확인",
+      "summary": [
+        "Meta가 12월 18일 30B 밀집 멀티모달 모델 Muse Glimmer 1.5의 가중치를 Apache 2.0으로 공개했다. 에이전트·코딩 작업과 로컬 실행을 겨냥한다.",
+        "컨텍스트는 약 1M 토큰이고 INT4 빌드는 약 22.1GiB, 24GiB GPU에서 512K 컨텍스트를 쓸 수 있다. llama.cpp·vLLM·SGLang·ExecuTorch를 지원하고 muse-inference 패키지도 함께 나왔다.",
+        "Meta 자체 벤치마크에서 Qwen4-35B-A3B를 일부 에이전트 코딩 테스트에서 앞섰지만 사실 지식은 약점이라는 평가가 있고, 지능 지수 수치는 매체마다 31~34로 다르다."
+      ],
+      "why": "로컬에서 무료로 돌리는 코딩·에이전트 모델을 Godot 툴이나 PyQt 앱 안에 붙여 쓸 수 있다.",
+      "howto": "Hugging Face 또는 dev.meta.ai에서 가중치를 받아 llama.cpp·vLLM 등으로 실행한다. 정확한 모델 저장소 이름은 원문 참고.",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "source": "Meta Research"
+    },
+    {
+      "title": "ByteDance, 영상 생성 모델 Seedance 2.6 발표 — 편집·연장·레퍼런스 강화",
+      "category": "creative",
+      "score": 80,
+      "published": "2026-12-16",
+      "buzz": "TechNode·Pandaily 보도 · 검색 확인",
+      "summary": [
+        "ByteDance가 12월 16일 Volcano Engine FORCE에서 Seedance 2.6과 더 빠르고 싼 Flash 버전을 발표했다.",
+        "영상 편집, 연장, 레퍼런스 기반 생성이 이전 2.5보다 좋아졌다고 밝혔고, CapCut에도 곧 들어온다고 한다.",
+        "API 개방 시점과 최대 길이·가격은 매체마다 달라 공식 확인이 안 됐다."
+      ],
+      "why": "모션그래픽 과제에서 레퍼런스 영상으로 컷을 만들거나 기존 클립을 연장하는 용도로 CapCut에 들어오면 바로 쓸 수 있다.",
+      "howto": "원문 참고 (CapCut 반영과 API 공개는 아직 대기 중).",
+      "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+      "source": "TechNode"
+    },
+    {
+      "title": "PixVerse-Omni 논문: 90초 2K 영상을 한 모델로 생성",
+      "category": "research",
+      "score": 74,
+      "published": "2026-12-16",
+      "buzz": "arXiv 12/16 · 검색 확인",
+      "summary": [
+        "PixVerse가 하나의 백본(Omni-One)으로 90초 길이 2K 영상과 오디오를 만든다는 논문을 냈다.",
+        "이미지 30장·영상 5개·오디오 5개까지 레퍼런스로 받고 최대 40샷의 타이밍을 제어한다.",
+        "저자 주장이며 PixVerse 블로그는 90초 2K를 향후 기능으로 설명해 서로 어긋난다. 코드는 DAGroup-PKU/PixVerse-Omni로 안내된다."
+      ],
+      "why": "긴 영상을 샷 단위로 제어하는 방향이 모션그래픽·단편 영상 파이프라인의 다음 모습을 보여준다.",
+      "howto": "원문 참고.",
+      "url": "https://aiweekly.co/alerts/pixverse-opens-omni-a-sparse-attention-model-generating-90-second-2k-videos",
+      "source": "AI Weekly"
+    }
+  ]
+}
