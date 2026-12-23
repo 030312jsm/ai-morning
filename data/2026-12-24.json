@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-24",
+  "note": "Claude Code·Codex 쪽 신규 소식 중 날짜가 확인되고 이미 싣지 않은 것이 적어 7건만 실었다. 연구 분야는 7일 이내 확인된 소식이 없어 생략했다. 일부 항목은 검색으로만 확인했다.",
+  "items": [
+    {
+      "title": "UI UX Pro Max 스킬 — 디자인 시스템·팔레트·폰트 조합을 에이전트에 주입",
+      "category": "skills",
+      "score": 86,
+      "published": "2026-12-23",
+      "buzz": "GitHub 스타 168.4k · 12/23 커밋 연속",
+      "summary": [
+        "UI/UX 디자인 지식을 코딩 에이전트에 넣어 주는 MIT 라이선스 스킬이다.",
+        "스타일 80종, 색상 팔레트 194개, 폰트 조합 74개, 22개 기술 스택, 디자인 시스템 생성기(Python 검색 스크립트)를 포함한다.",
+        "12/23에도 three.js 포인터 좌표 수정, CLI 전역 설치 감지 수정 등 커밋이 이어졌다. 릴리스 버전 표기는 확인되지 않는다."
+      ],
+      "why": "웹앱·Godot UI·PyQt 화면의 색상·폰트 선택을 Claude Code에 맡길 때 바로 쓸 수 있다.",
+      "howto": "Claude Code: `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` 후 `/plugin install ui-ux-pro-max@ui-ux-pro-max-skill`. Codex: `npm install -g ui-ux-pro-max-cli` 후 `uipro init --ai codex`.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "GitHub"
+    },
+    {
+      "title": "transitions.dev — UI 모션 전환 43종 라이브러리 + 에이전트 스킬",
+      "category": "skills",
+      "score": 84,
+      "published": "2026-12-23",
+      "buzz": "GitHub 스타 7.9k · 12/20~23 커밋",
+      "summary": [
+        "복사해 쓰는 CSS 전환 효과 43개 이상을 모은 오픈소스 UI 모션 프로젝트다.",
+        "에이전트 스킬과 CLI, 전환을 다듬는 Refine 도구가 함께 들어 있다.",
+        "일부 전환(confetti-burst 등)은 Pro 로그인이 필요하다."
+      ],
+      "why": "모션그래픽 감각을 웹앱 UI 애니메이션으로 옮길 때 에이전트가 검증된 전환 코드를 바로 쓰게 해 준다.",
+      "howto": "스킬: `npx skills add Jakubantalik/transitions.dev`. 전환 하나만: `npx transitions-dev add card-resize`, 무료 전체: `npx transitions-dev add --free`.",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "source": "GitHub"
+    },
+    {
+      "title": "Claude Code 2.1.353: MCP 서버가 스킬을 제공하는 기능 정식(GA)",
+      "category": "claude",
+      "score": 83,
+      "published": "2026-12-18",
+      "buzz": "릴리스 항목 137개 · 검색 확인",
+      "summary": [
+        "MCP 서버가 도구와 함께 재사용 가능한 스킬을 내려주는 기능이 베타에서 정식으로 바뀌었다.",
+        "수동으로 추가한 서버의 스킬은 2.1.331 이상, claude.ai 커넥터 스킬은 2.1.347 이상이 필요하다는 보도가 있다.",
+        "같은 릴리스에서 claude -p JSON 출력에 earlier_results 필드가 추가됐고, 일부 구형 암호 연결은 2027-01-04 이후 종료된다."
+      ],
+      "why": "직접 만든 MCP 서버(예: After Effects·Roblox 연동)에 사용법 스킬을 같이 실어 배포할 수 있다.",
+      "howto": "`claude update`로 2.1.353 이상으로 올린 뒤 스킬을 제공하는 MCP 서버를 `claude mcp add`로 연결. 자세한 설정은 원문 참고.",
+      "url": "https://ai-tldr.dev/releases/anthropic-claude-code-2-1-353/",
+      "source": "ai-tldr.dev"
+    },
+    {
+      "title": "Mistral 5 Nano·Flash 오픈웨이트 프리뷰 공개 (NVIDIA 공동 개발)",
+      "category": "tools",
+      "score": 78,
+      "published": "2026-12-17",
+      "buzz": "Artificial Analysis 지수 Flash 40.4 · 검색 확인",
+      "summary": [
+        "Flash는 총 422B(활성 약 24B), Nano는 총 95B 파라미터이고 둘 다 1M 토큰 컨텍스트를 지원한다.",
+        "Nano는 Hopper GPU 한 장에서 돌도록 설계됐다. Mistral 플랫폼과 OpenRouter에서 프리뷰로 쓸 수 있다.",
+        "Mistral Ecosystem Open-Weight 5 라이선스(수정 MIT)라 상업 사용 전 조건 확인이 필요하다. 파라미터·벤치 수치는 매체마다 조금 다르다."
+      ],
+      "why": "OpenRouter로 바로 호출해 코딩 보조 모델 후보로 비교해 볼 수 있다.",
+      "howto": "OpenRouter 또는 Mistral 플랫폼에서 모델 선택. 가중치 다운로드와 라이선스는 원문 참고.",
+      "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Prime Intellect, 284B 오픈웨이트 에이전트 모델 INTELLECT-4 공개",
+      "category": "tools",
+      "score": 74,
+      "published": "2026-12-18",
+      "buzz": "MIT 라이선스 · 활성 13B · 검색 확인",
+      "summary": [
+        "284B MoE(활성 13B), 컨텍스트 1M, MIT 라이선스로 Hugging Face에 가중치가 올라왔다.",
+        "DeepSeek-V4-Flash-Base 기반이며 학습·에이전트 소프트웨어(prime-rl, verifiers, Prime Agent)도 오픈소스다.",
+        "자체 하네스 Prime Agent에서 71.6%, Claude Code에서는 66.7%로 하네스에 따라 점수가 달라진다. 가중치만 약 284GB라 개인 PC 구동은 어렵다."
+      ],
+      "why": "오픈 모델이 Claude Code 하네스에서 어느 정도 나오는지 가늠하는 기준점이 된다.",
+      "howto": "가중치는 Hugging Face `primeintellect/INTELLECT-4`. 호스팅 API 사용법은 원문 참고.",
+      "url": "https://primeintellect.ai/blog/intellect-4",
+      "source": "Prime Intellect"
+    },
+    {
+      "title": "Meta, 영상 생성 모델 Muse Video 2 출시 — 멀티샷·영상 연장",
+      "category": "creative",
+      "score": 72,
+      "published": "2026-12-16",
+      "buzz": "검색 확인",
+      "summary": [
+        "Meta가 Muse Video 2와 Muse Image 2를 함께 내놓았다.",
+        "여러 샷을 이어 만드는 멀티샷 생성과 영상 연장을 지원하고, Meta의 AI 에이전트와 API로 쓸 수 있다.",
+        "세부 가격·해상도·길이 제한은 확인하지 못했다."
+      ],
+      "why": "영상 작업의 컷 소스·스토리보드용 클립을 만들 때 쓸 후보 모델이다.",
+      "howto": "Meta AI 에이전트 또는 API에서 사용. 자세한 접근 방법은 원문 참고.",
+      "url": "https://news.livedoor.com/article/detail/33080146/",
+      "source": "livedoor News"
+    },
+    {
+      "title": "Pi 코딩 에이전트 v1.11.0 — Claude Opus 5.6·Sonnet 5.6 추가",
+      "category": "tools",
+      "score": 68,
+      "published": "2026-12-21",
+      "buzz": "GitHub 스타 128.9k",
+      "summary": [
+        "Pi는 통합 LLM API와 에이전트 루프, TUI를 갖춘 오픈소스 코딩 에이전트 도구다.",
+        "v1.11.0은 Claude Opus 5.6·Sonnet 5.6을 anthropic provider에 추가하고, models.json에서 decision·image 모델을 지정할 수 있게 했다.",
+        "긴 대화·프롬프트 렌더링이 빨라지고 마크다운 파일 링크를 클릭할 수 있다."
+      ],
+      "why": "Claude Code 외의 하네스를 비교해 보고 싶을 때 가볍게 써 볼 수 있다.",
+      "howto": "설치 방법은 원문(README) 참고. 업데이트는 `pi update`.",
+      "url": "https://github.com/earendil-works/pi/releases",
+      "source": "GitHub"
+    }
+  ]
+}
