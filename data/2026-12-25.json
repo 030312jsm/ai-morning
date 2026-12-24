@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-25",
+  "note": "어제 이후 새로 확인되고 날짜가 검증된 소식이 1건뿐이라 그것만 실었다. 7일을 넘긴 소식으로 채우지 않았다.",
+  "items": [
+    {
+      "title": "Claude Code v2.1.358 — Windows Git Bash에서 rm 명령을 auto mode가 직접 검사",
+      "category": "claude",
+      "score": 66,
+      "published": "2026-12-24",
+      "buzz": "공식 릴리스",
+      "summary": [
+        "Claude Code v2.1.358이 12월 24일 릴리스됐다. v2.1.356(12/22)·v2.1.357(12/23)은 버그 수정·안정성 개선만 있었다.",
+        "Windows에서 Git Bash로 실행한 `rm`의 대상이 명령에 명시되지 않은 경우(예: `cd out && rm -rf *`)에도 auto mode가 이를 검사하게 됐다. 전에는 묻거나 거부했다.",
+        "변경은 Windows의 auto mode 한정이며 그 밖의 새 기능은 릴리스 노트에 없다."
+      ],
+      "why": "Windows에서 Claude Code로 PyQt 툴을 만들며 auto mode를 쓰는 사람에게 직접 해당하는 변경이다.",
+      "howto": "업데이트 후 `claude --version`으로 2.1.358 이상인지 확인한다. 자세한 내용은 원문 참고.",
+      "url": "https://github.com/anthropics/claude-code/releases",
+      "source": "GitHub anthropics/claude-code"
+    }
+  ]
+}
