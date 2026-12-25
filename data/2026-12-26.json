@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-26",
+  "note": "오늘은 신선한(7일 이내) 소식 중 확인 가능한 것만 실어 9건입니다.",
+  "items": [
+    {
+      "title": "gstack v1.114.1 — /qa 27% 빨라지고 비용 절반, 보안 수정 포함",
+      "category": "skills",
+      "score": 84,
+      "published": "2026-12-24",
+      "buzz": "릴리스 v1.114.1.0 · 검색 확인",
+      "summary": [
+        "garrytan/gstack(Claude Code 스킬 모음)이 12/23 v1.114.0, 12/24 v1.114.1.0을 연달아 냈다.",
+        "/qa·/qa-only가 약 27% 빠르고 비용은 절반 수준(제작자 테스트 기준), /review는 대폭 짧아졌고 /gstack-ship은 리뷰어 둘을 동시에 시작한다. /careful은 SQL DELETE 전에 확인한다.",
+        "두 릴리스 모두 보안 수정이 포함돼 업데이트가 권장된다. 더 많은 버그를 찾는다는 증거는 아니라고 제작자가 밝혔다."
+      ],
+      "why": "웹앱·툴을 Claude Code로 만들 때 QA·리뷰·배포 흐름을 슬래시 커맨드로 바로 돌릴 수 있다.",
+      "howto": "이미 설치했다면 `/gstack-upgrade`. 새로 설치: `git clone https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup` (Windows는 `./setup` 재실행).",
+      "url": "https://github.com/garrytan/gstack/releases",
+      "source": "GitHub"
+    },
+    {
+      "title": "HyperFrames — 코딩 에이전트가 HTML로 짠 영상을 MP4로 렌더",
+      "category": "creative",
+      "score": 80,
+      "published": "2026-12-25",
+      "buzz": "⭐113k, 7일간 +3,755",
+      "summary": [
+        "HeyGen의 HyperFrames는 에이전트가 HTML·CSS·JavaScript로 장면을 쓰면 MP4로 렌더하는 스킬+플러그인이다.",
+        "Claude Code 스킬 주간 랭킹 상위권(주간 +3,755 스타).",
+        "세부 설치 방법은 README를 확인해야 한다."
+      ],
+      "why": "모션그래픽을 코드로 만들고 Claude Code에 반복 작업을 맡길 수 있어 AE 작업의 보조 수단이 된다.",
+      "howto": "원문 README 참고.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub"
+    },
+    {
+      "title": "After Effects AI Assistant — 정리·표현식 수정·컴프 리사이즈, MCP 지원 예정",
+      "category": "creative",
+      "score": 79,
+      "published": "2026-12-22",
+      "buzz": "RedShark News · 검색 확인",
+      "summary": [
+        "After Effects 27의 AI Assistant는 자연어 패널로 지저분한 프로젝트 정리, 깨진 표현식 수정, 컴프 크기 조정, Premiere용 템플릿 제작을 돕는다.",
+        "Adobe는 앞으로 어시스턴트 안에서 스킬을 만들 수 있게 하고 MCP를 지원해 외부 AI 에이전트를 연결할 계획이다.",
+        "기업 환경에서는 관리자가 역할을 부여하기 전까지 기본 비활성이다."
+      ],
+      "why": "영상학과에서 AE를 쓰는 독자가 반복 작업과 표현식 오류를 바로 줄일 수 있다.",
+      "howto": "After Effects 27에서 AI Assistant 패널을 연다. 자세한 위치는 Adobe 도움말 참고.",
+      "url": "https://www.redsharknews.com/after-effects-for-editors-let-the-ai-assistant-handle-the-scary-parts",
+      "source": "RedShark News"
+    },
+    {
+      "title": "claude-mem 17.x — 세션 요약을 기억해 다음 세션에 이어주는 플러그인",
+      "category": "skills",
+      "score": 78,
+      "published": "2026-12-25",
+      "buzz": "⭐124k, 7일간 +801",
+      "summary": [
+        "Claude Code 세션마다 압축 요약을 저장해 이후 세션에서 맥락으로 재사용하는 플러그인.",
+        "로컬 대시보드(My Work), 저장된 리뷰 카드·규칙 제안, 선택형 클라우드 동기화·팀 공유 기능이 README에 소개돼 있다.",
+        "`npm install -g claude-mem`은 라이브러리만 설치하고 플러그인 훅은 설치하지 않으니 아래 명령을 써야 한다."
+      ],
+      "why": "긴 프로젝트(게임·툴)를 여러 날에 걸쳐 만들 때 매번 맥락을 다시 설명하지 않아도 된다.",
+      "howto": "`npx claude-mem install` 또는 Claude Code에서 `/plugin marketplace add thedotmack/claude-mem` 후 `/plugin install claude-mem`.",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "source": "GitHub"
+    },
+    {
+      "title": "Claude Code v2.1.358 — Windows Git Bash의 `rm -rf *` 같은 명령도 auto mode가 검사",
+      "category": "claude",
+      "score": 76,
+      "published": "2026-12-24",
+      "buzz": "공식 릴리스",
+      "summary": [
+        "v2.1.358(12/24)은 Windows에서 Git Bash의 `cd out && rm -rf *`처럼 대상이 글자 그대로 적히지 않은 rm을 auto mode가 직접 검사하게 했다.",
+        "이전에는 묻거나 거부했다.",
+        "v2.1.356·357(12/22·23)은 버그 수정·안정성 개선만 있다."
+      ],
+      "why": "Windows에서 auto mode를 쓰는 사용자에게 직접 해당하는 변화다.",
+      "howto": "`claude update` 또는 재설치 후 `claude --version`으로 확인.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "source": "GitHub anthropics/claude-code"
+    },
+    {
+      "title": "Codex 0.180.0 — --effort 옵션, MCP 장기 작업 추적",
+      "category": "tools",
+      "score": 74,
+      "published": "2026-12-23",
+      "buzz": "공식 릴리스",
+      "summary": [
+        "`codex exec`·`codex review`에서 `--effort`로 추론 강도를 지정할 수 있다.",
+        "오래 걸리는 MCP 작업을 끝까지 따라가며 진행 상황을 보여준다.",
+        "적격 `workspace-write` 세션은 자동 승인 검토가 기본이며, /export 메시지 누락과 Linux 샌드박스 권한 버그가 수정됐다."
+      ],
+      "why": "Codex를 Claude Code와 병행해 쓴다면 스크립트에서 effort를 조절할 수 있다.",
+      "howto": "Codex를 최신 버전으로 업데이트 후 `codex exec --effort <수준> \"작업\"`. 값 목록은 원문 참고.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "source": "GitHub openai/codex"
+    },
+    {
+      "title": "Claude Code 실험 기능 advisor, 2027년 1월 5일에 기본 비활성화",
+      "category": "claude",
+      "score": 70,
+      "published": "2026-12-21",
+      "buzz": "공식 체인지로그",
+      "summary": [
+        "실험 기능 advisor가 2027-01-05부터 Anthropic API·앱 사용자에게 꺼진다.",
+        "그때까지는 환경 변수로 다시 켤 수 있다.",
+        "환경 변수 이름은 원문에서 확인해야 한다."
+      ],
+      "why": "advisor를 쓰고 있다면 워크플로 변경 시점을 미리 알 수 있다.",
+      "howto": "원문 체인지로그 참고.",
+      "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "source": "Claude 체인지로그"
+    },
+    {
+      "title": "Claude 프로젝트끼리 메시지 보내기(베타)",
+      "category": "claude",
+      "score": 62,
+      "published": "2026-12-22",
+      "buzz": "공식 체인지로그",
+      "summary": [
+        "한 프로젝트가 다른 프로젝트에 메시지를 보낼 수 있게 됐다.",
+        "Pro·Max·Ultra 대상 베타.",
+        "세부 사용법은 원문 참고."
+      ],
+      "why": "작업을 프로젝트별로 나눠 쓰는 경우 서로 연결할 수 있다.",
+      "howto": "원문 참고.",
+      "url": "https://claude.com/changelog/projects-can-message-each-other",
+      "source": "Claude 체인지로그"
+    },
+    {
+      "title": "OpenAI, 개발 중인 GPT-Ada로 이론물리 난제 진전 발표",
+      "category": "research",
+      "score": 58,
+      "published": "2026-12-21",
+      "buzz": "검색 확인",
+      "summary": [
+        "OpenAI는 12/21 물리학자들이 개발 중인 모델 GPT-Ada로 이론물리의 수십 년 된 문제 두 건에서 진전을 냈다고 밝혔다.",
+        "관련 논문 하나는 12/18 arXiv에 제출됐다.",
+        "GPT-Ada는 초대 기반 조기 접근으로 알려졌고 가격은 공개되지 않았다."
+      ],
+      "why": "모델 능력 동향을 파악하는 참고 소식이다.",
+      "howto": "원문 참고.",
+      "url": "https://xenospectrum.com/en/gpt-ada-physics-preprints-ai-disclosure/",
+      "source": "XenoSpectrum"
+    }
+  ]
+}
