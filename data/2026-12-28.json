@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-28",
+  "note": "연말이라 새 소식이 적은 날 — 최근 7일 안의 신규 항목만 5건 실었습니다.",
+  "items": [
+    {
+      "title": "cinetic — 코딩 에이전트가 모션 디자인 영상을 코드로 만들어 주는 스킬",
+      "category": "skills",
+      "score": 88,
+      "published": "2026-12-27",
+      "buzz": "GitHub 14.3k★ · 주간 +8.8k",
+      "summary": [
+        "Leonxlnx/cinetic은 에이전트가 대본 작성, 아트워크 애니메이션, 음악 컷 편집, 내보내기 검수까지 맡아 런치 필름·기능 데모 영상과 편집 가능한 코드를 함께 내놓는 모션 디자인 스킬이다.",
+        "3.1에서 글자 안에 움직이는 샷 넣기, 경로를 따라 휘는 타이포, 음성에 맞춘 단어별 타이밍, 컷 전환용 합성 효과 8종, 느린 구간을 찾는 페이스 리뷰가 추가됐다. 기본 출력은 1920×1080 60fps.",
+        "로컬 도구는 Python 3.10+와 FFmpeg가 필요하다. 라이선스는 MIT이며, 사운드 카탈로그의 음원은 각자의 이용 조건을 따른다."
+      ],
+      "why": "영상학과에서 모션그래픽을 하는 사람에게 AE 없이 코드로 런치 영상·데모 영상을 뽑는 흐름을 바로 시험해 볼 수 있다.",
+      "howto": "Claude Code에서 `/plugin marketplace add Leonxlnx/cinetic` 후 `/plugin install cinetic@cinetic`. Codex는 `codex plugin marketplace add Leonxlnx/cinetic` 후 `codex plugin add cinetic@cinetic`. 범용: `npx skills add Leonxlnx/cinetic --skill cinetic-studio`.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "GitHub"
+    },
+    {
+      "title": "jakubkrehel/skills — UI·모션·타이포·접근성까지 17개 인터페이스 스킬",
+      "category": "skills",
+      "score": 84,
+      "published": "2026-12-27",
+      "buzz": "GitHub 14.7k★ · 주간 +1.9k",
+      "summary": [
+        "better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout, better-writing 등 화면을 다듬는 스킬 묶음이다.",
+        "interface-review(브랜치·PR의 UI 회귀 검토), break(컴포넌트 스트레스 테스트), state-machine(모든 상태를 임시 페이지에 렌더), viewport-audit(전 폭 점검 후 전후 스크린샷 저장), build-design(Figma·이미지로 UI 구현), afk(자리 비운 사이 작업 후 로컬 브랜치에 보고서) 같은 직접 호출형 스킬도 있다.",
+        "저장소 설명에 마지막 커밋 날짜가 표시되지 않아 게시일은 주간 급상승 기준으로 적었다."
+      ],
+      "why": "PyQt·웹앱 UI를 직접 만드는 1인 개발자가 디자인 리뷰와 접근성 점검을 에이전트에게 맡길 수 있다.",
+      "howto": "`npx skills add jakubkrehel/skills`",
+      "url": "https://github.com/jakubkrehel/skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "ponytail — AI 에이전트가 코드를 덜 쓰게 만드는 스킬",
+      "category": "skills",
+      "score": 80,
+      "published": "2026-12-27",
+      "buzz": "GitHub 220k★ · 주간 +5.2k",
+      "summary": [
+        "'가장 게으른 시니어 개발자처럼 생각하라'는 프롬프트·스킬로, 없앨 수 있는 코드는 쓰지 않도록 에이전트를 유도한다. Claude Code, Codex, Cursor, Copilot에서 쓸 수 있다.",
+        "`/ponytail`로 lite·full·ultra 강도를 고르고, `/ponytail-review`(diff 검토), `/ponytail-audit`(저장소 전체 점검), `/ponytail-task-to-pr`(작업을 PR로 만들고 리뷰 반복, 병합은 안 함), `/ponytail-debt`(미룬 shortcut 주석 모음)를 제공한다.",
+        "코드량·비용·토큰이 줄어든다는 수치는 저자가 내놓은 벤치마크라 직접 검증되지 않았다."
+      ],
+      "why": "에이전트가 과하게 짠 코드를 정리해 토큰과 리뷰 시간을 아끼고 싶은 개발자에게 맞다.",
+      "howto": "Claude Code: `/plugin marketplace add DietrichGebert/ponytail` 후 `/plugin install ponytail@ponytail`. Codex: `codex plugin marketplace add DietrichGebert/ponytail`, `codex plugin add ponytail@ponytail` 후 `/hooks`에서 훅 2개를 신뢰 처리.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub"
+    },
+    {
+      "title": "Ant Group, 560B MoE 'Ling-3.3-flash' 가중치 공개",
+      "category": "tools",
+      "score": 66,
+      "published": "2026-12-25",
+      "buzz": "Artificial Analysis 지수 41 · 검색 확인",
+      "summary": [
+        "InclusionAI(Ant Group)가 Hugging Face에 Ling-3.3-flash 가중치를 공개했다. 총 560B, 활성 25B의 MoE이며 텍스트·이미지·비디오 입력과 1M 토큰 컨텍스트를 지원한다.",
+        "Artificial Analysis 지수 41로, 150B 이상 오픈 웨이트 모델 중앙값 30보다 높다고 보도됐다. 라이선스는 MIT로 보도됐지만 상업 사용 전 모델 카드 확인이 필요하다.",
+        "SGLang 사용이 권장되고 vLLM 지원이 메인에 병합된 것으로 알려졌다. 560B라 개인 PC 로컬 실행은 현실적이지 않다."
+      ],
+      "why": "무료에 가까운 호스팅(입력 100만 토큰당 $0.30)으로 쓸 수 있는 대형 오픈 모델 후보를 파악해 둘 수 있다.",
+      "howto": "Hugging Face의 inclusionAI/Ling-3.3-flash 페이지에서 가중치와 SGLang 실행법 확인.",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "RSIBench: AI 에이전트는 자기 하네스를 스스로 개선할 수 있을까?",
+      "category": "research",
+      "score": 62,
+      "published": "2026-12-24",
+      "buzz": "HF Daily Papers 상위권 · 검색 확인",
+      "summary": [
+        "에이전트가 모델 주변의 스캐폴딩(컨텍스트 처리, 도구, 피드백)을 고쳐 보고, 그 개선이 처음 보는 과제에서도 통하는지 보는 벤치마크다.",
+        "보도에 따르면 프런티어 모델 7개가 평균 +3.75점 향상했고 Claude Opus 5가 +8.33점으로 가장 높았다. 프롬프트만 고친 경우(+1.87)보다 실행 모듈을 고친 경우(+8.14)가 효과가 컸다.",
+        "수치는 2차 보도 기준이며, 모델에 따라 보류 과제 점수가 오히려 떨어진 사례도 있다. 소속 기관 표기도 출처마다 다르다."
+      ],
+      "why": "CLAUDE.md·훅·스킬 같은 하네스를 손볼 때 어디를 고쳐야 효과가 큰지 참고할 근거가 된다.",
+      "howto": "원문 참고 (코드와 데이터는 rsigym.org에 공개된 것으로 알려짐).",
+      "url": "https://alphaxiv.org/abs/2612.41450",
+      "source": "alphaXiv"
+    }
+  ]
+}
