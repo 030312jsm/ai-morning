@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-29",
+  "note": "연말이라 새 소식이 적고 대부분의 출처가 열리지 않아, 날짜를 확인한 skills 분야 5건만 실었습니다.",
+  "items": [
+    {
+      "title": "agent-sprite-forge — 텍스트 한 줄로 2D 게임 캐릭터·모션·맵을 뽑는 스킬 묶음",
+      "category": "skills",
+      "score": 88,
+      "published": "2026-12-28",
+      "buzz": "GitHub Trending 일간 +1,490★ · 총 10.6k★",
+      "summary": [
+        "요청을 2D 게임 아트(캐릭터, 동작 시트, 맵, 브라우저에서 돌아가는 플레이 페이지)로 바꿔 주는 에이전트 스킬 모음입니다.",
+        "PNG 프레임·시트와 함께 Aseprite·Godot 4 내보내기, WebM/MP4, Tiled·LDtk 맵 파일을 만들어 줍니다.",
+        "Claude Code는 지휘만 하고 직접 그림은 못 그려서 Codex 등 다른 에이전트와 함께 써야 합니다. 손·얼굴은 직접 확인해야 하고, 영상 클립은 ffmpeg 5.1+, 일부 전투·횡스크롤 장면은 Blender 4.2+가 필요합니다."
+      ],
+      "why": "Godot로 게임을 만드는 1인 개발자가 스프라이트·맵 소스를 바로 Godot 4 형식으로 받아 프로토타입 속도를 올릴 수 있습니다.",
+      "howto": "claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills → claude plugin install agent-sprite-forge@agent-sprite-forge → python -m pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub"
+    },
+    {
+      "title": "Agent Reach — 에이전트에 Reddit·YouTube·GitHub 읽기/검색을 붙이는 CLI",
+      "category": "skills",
+      "score": 80,
+      "published": "2026-12-28",
+      "buzz": "GitHub Trending 일간 +2,228★ · 총 128.5k★",
+      "summary": [
+        "하나의 CLI로 Twitter, Reddit, YouTube, GitHub, Bilibili 등을 읽고 검색할 수 있게 해 주는 도구입니다. 읽기 전용이라 글 작성·좋아요·메시지는 못 합니다.",
+        "Claude Code, Codex, Cursor 등 MCP 또는 로컬 명령을 쓰는 에이전트에서 쓸 수 있습니다.",
+        "일부 채널은 로그인이 필요하고(Chrome 세션 복사), Twitter·Facebook·Instagram은 실험적이라 언제든 막힐 수 있습니다. PyPI의 agent-reach는 무관한 다른 패키지이니 pip로 설치하면 안 됩니다."
+      ],
+      "why": "자료 조사·레퍼런스 수집을 Claude Code 안에서 바로 돌릴 수 있어, 영상·모션 레퍼런스 탐색에도 쓸 수 있습니다.",
+      "howto": "uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip (또는 에이전트에 README의 install.md 주소를 주고 설치를 맡김)",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub"
+    },
+    {
+      "title": "MinerU — PDF·Office 문서를 LLM용 마크다운으로 바꾸는 스킬 포함",
+      "category": "skills",
+      "score": 74,
+      "published": "2026-12-28",
+      "buzz": "GitHub Trending 일간 +1,076★ · 총 88.2k★",
+      "summary": [
+        "PDF, 이미지, Office 문서를 마크다운/구조화 JSON으로 변환하는 오픈소스 도구입니다.",
+        "저장소에 mineru 스킬(skills/mineru)이 들어 있어 에이전트 워크플로에 바로 붙일 수 있습니다.",
+        "Python 3.11~3.14가 필요하고, MCP 지원은 README에 언급되어 있지 않습니다."
+      ],
+      "why": "논문·기획서·게임 레퍼런스 PDF를 Claude Code에 읽히기 쉬운 형태로 바꿔 줍니다.",
+      "howto": "npx skills add opendatalab/MinerU --skill mineru --global --yes (라이브러리만 쓰려면 uv pip install -U \"mineru>=4.0,<5\")",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub"
+    },
+    {
+      "title": "linkedin-skills — 링크드인 글·댓글을 내 말투로 쓰는 12개 스킬",
+      "category": "skills",
+      "score": 50,
+      "published": "2026-12-28",
+      "buzz": "GitHub Trending 일간 +911★ · 총 8.9k★",
+      "summary": [
+        "링크드인 게시글·댓글·답글 초안을 쓰고 AI 티가 나는 표현을 지워 주는 Claude Code·Codex 스킬 12개입니다.",
+        "모든 스킬이 초안을 보여 주고 승인을 기다린 뒤에야 게시합니다.",
+        "Apify·Publora 연동은 선택 사항입니다."
+      ],
+      "why": "개발 기록이나 포트폴리오를 링크드인에 올릴 때 글쓰기 시간을 줄일 수 있습니다.",
+      "howto": "/plugin marketplace add sergebulaev/linkedin-skills 후 /plugin install linkedin-skills@linkedin-skills (또는 npx skills add sergebulaev/linkedin-skills)",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "bengous/claude-code-plugins 12-27 릴리스 — 플러그인 14개 갱신, 7개 제거",
+      "category": "skills",
+      "score": 45,
+      "published": "2026-12-27",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "한 개발자의 Claude Code 플러그인 마켓플레이스가 14개 플러그인을 갱신하고 7개를 제거했습니다.",
+        "git 2.0.0, github-flow 5.0.0, claude-meta-tools 10.0.0 등 9개에 호환성이 깨지는 변경이 있고, architecture-map 0.1.3이 새로 나왔습니다.",
+        "제거된 것: mermaid-diagrams, software-craft, design-studio 등 7개."
+      ],
+      "why": "이 마켓플레이스를 쓰고 있다면 업데이트 전에 깨지는 변경을 확인해야 합니다.",
+      "howto": "Claude Code에서 /plugin → Marketplaces 탭 → bengous-plugins → Update marketplace. 제거: claude plugin uninstall <plugin>@bengous-plugins",
+      "url": "https://github.com/bengous/claude-code-plugins/releases/tag/release-2026-12-27",
+      "source": "GitHub"
+    }
+  ]
+}
