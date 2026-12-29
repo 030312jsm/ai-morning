@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-30",
+  "note": "연말 연휴라 새 소식이 적어, 날짜가 확인된 4건만 실었습니다.",
+  "items": [
+    {
+      "title": "ComfyUI v0.50.0 — Seedance 2.6·PixVerse V7·Topaz Starlight 등 파트너 노드 대거 추가",
+      "category": "creative",
+      "score": 80,
+      "published": "2026-12-23",
+      "buzz": "GitHub 릴리스",
+      "summary": [
+        "ComfyUI가 v0.50.0을 12월 23일에 공개했다.",
+        "양자화 가중치 GEMM 최적화, Windows의 SM90·SM10X GPU에서 cuDNN attention 우선 적용, Kandinsky ImageSR 2.0 지원이 들어갔고 transformers 의존성이 빠졌다.",
+        "파트너 노드로 Seedance 2.6(+Flash), PixVerse V7, Topaz Starlight 2.7·Hyperion 3, Claude Opus 5.6·Sonnet 5.6이 추가됐다."
+      ],
+      "why": "영상 생성·업스케일 모델을 한 노드 그래프에서 돌려 보며 After Effects 작업용 소스를 만들기 좋다.",
+      "howto": "ComfyUI를 v0.50.0으로 업데이트한 뒤 Partner Nodes에서 원하는 모델 노드를 추가한다. 파트너 노드는 별도 API 크레딧이 필요할 수 있다.",
+      "url": "https://github.com/comfyanonymous/ComfyUI/releases",
+      "source": "GitHub (ComfyUI)"
+    },
+    {
+      "title": "career-ops — Claude Code·Codex에서 돌리는 로컬 구직 에이전트",
+      "category": "skills",
+      "score": 66,
+      "published": "2026-12-29",
+      "buzz": "GitHub ★91.6k · 오늘 급상승 · 검색 확인",
+      "summary": [
+        "채용 공고 URL을 넣으면 공고가 아직 열려 있는지 확인하고 내 CV와 맞춰 점수를 매긴다.",
+        "리포트 작성, 이력서·커버레터 맞춤 수정, 면접 준비, 지원 현황 트래커 기록까지 해 준다.",
+        "지원서를 대신 제출하지는 않고 사용자가 직접 검토해 제출한다."
+      ],
+      "why": "졸업 후 포트폴리오·이력서를 공고별로 맞춰 쓸 때 Claude Code만으로 워크플로를 짤 수 있다.",
+      "howto": "`npx @santifer/career-ops init` 실행 후 `cd career-ops && claude` 에서 공고 URL을 붙여 넣는다.",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "source": "GitHub"
+    },
+    {
+      "title": "agentproto 12-29 릴리스 — Claude Code·Codex 로그인 연동과 배치 작업 서비스",
+      "category": "skills",
+      "score": 58,
+      "published": "2026-12-29",
+      "buzz": "GitHub 릴리스 (패키지 132개)",
+      "summary": [
+        "코딩 에이전트를 데몬·CLI로 돌리는 TypeScript 모노레포 agentproto가 12월 29일 릴리스를 냈다.",
+        "Claude Code는 자체 로그인을 그대로 써서 토큰 만료로 세션이 끊기지 않고, 도구 호출은 기본 30분 타임아웃이 걸린다.",
+        "비용 상한을 요구하는 배치 서비스, E2B 샌드박스, Telegram 승인 연동이 포함됐고 runtime@8.0.0 등에 호환 깨짐이 있다."
+      ],
+      "why": "Claude Code·Codex를 서버에서 자동으로 돌리는 구조를 만들 때 참고할 만한 오픈소스다.",
+      "howto": "릴리스 노트의 `@latest` 패키지를 `npm install` 로 갱신하고 데몬도 함께 업데이트한다(Node 22.19.0 이상).",
+      "url": "https://github.com/agentproto/ts/releases/tag/release/2026-12-29",
+      "source": "GitHub (agentproto)"
+    },
+    {
+      "title": "DSH Go — Claude Code·Codex·Gemini CLI를 폰에서 쓰는 크로스플랫폼 클라이언트",
+      "category": "tools",
+      "score": 52,
+      "published": "2026-12-29",
+      "buzz": "GitHub ★84.7k · 검색 확인",
+      "summary": [
+        "DeepSeek Harness와 Claude Code, Codex, Gemini CLI를 한 UI에서 전환해 쓰는 커뮤니티 클라이언트다.",
+        "Android·iOS·HarmonyOS·Windows·macOS·Linux를 지원하고, 폰에서 로컬로 돌리거나 SSH·LAN 게이트웨이로 PC에 연결한다.",
+        "iOS와 HarmonyOS는 서명되지 않은 패키지라 직접 서명해야 하고, macOS 앱은 공증되지 않았다."
+      ],
+      "why": "외출 중에도 폰으로 PC의 Claude Code 세션을 확인하고 이어 쓸 수 있다.",
+      "howto": "GitHub Releases에서 플랫폼별 파일을 받는다(Windows는 zip을 풀어 실행). PC 연결은 SSH 또는 LAN 게이트웨이로 설정한다.",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    }
+  ]
+}
