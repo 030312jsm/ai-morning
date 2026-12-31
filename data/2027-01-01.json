@@ -1,0 +1,134 @@
+{
+  "date": "2027-01-01",
+  "note": "연말 연휴로 공식 발표·논문·모델 소식이 적어 GitHub 트렌딩 위주로 8건을 실었다. claude·research 분야는 7일 이내 새 소식을 확인하지 못해 생략했다.",
+  "items": [
+    {
+      "title": "Matt Pocock의 엔지니어링 스킬 모음, GitHub Trending 급상승",
+      "category": "skills",
+      "score": 91,
+      "published": "2026-12-31",
+      "buzz": "GitHub 363.5k★ · Trending 일일 +1,482★",
+      "summary": [
+        "TypeScript 교육자 Matt Pocock이 자신의 .agents 디렉터리를 그대로 공개한 스킬 저장소다.",
+        "grill-me, tdd, diagnosing-bugs, to-spec, implement, handoff, code-review 등 사용자 호출형·모델 호출형 스킬로 구성된다.",
+        "설치 후 저장소마다 /setup-matt-pocock-skills를 한 번 실행해야 한다."
+      ],
+      "why": "Claude Code로 앱·게임을 만들 때 TDD·버그 진단·핸드오프 같은 워크플로를 바로 가져다 쓸 수 있다.",
+      "howto": "claude plugin install mattpocock-skills@claude-plugins-official 후 저장소에서 /setup-matt-pocock-skills 실행. 다른 에이전트는 npx skills@latest add mattpocock/skills -a <agent>.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub"
+    },
+    {
+      "title": "raea: 코드로 영상·모션그래픽·3D를 만들고 MCP로 에이전트가 편집",
+      "category": "creative",
+      "score": 89,
+      "published": "2026-12-31",
+      "buzz": "GitHub 9.5k★ · Trending 일일 +430★",
+      "summary": [
+        "Solid와 Three.js로 쓴 TypeScript 장면을 내 GPU에서 영상·광고·모션그래픽·3D·게임으로 렌더링하는 엔진이다.",
+        "raea render flight.tsx flight.mp4처럼 CLI로 렌더하고, raea mcp로 MCP 호환 에이전트에 연결해 요청대로 코드를 수정하게 할 수 있다.",
+        "v0.3은 0.2 이하 프로젝트와 호환되지 않고, Linux는 FFmpeg와 오디오 라이브러리가 필요하다."
+      ],
+      "why": "모션그래픽 작업을 Claude Code에게 코드로 시킬 수 있어 After Effects 밖의 빠른 시안 제작에 쓸 만하다.",
+      "howto": "Windows PowerShell: irm https://raea.io/install.ps1 | iex → claude mcp add raea -- raea mcp → raea render flight.tsx flight.mp4",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source": "GitHub"
+    },
+    {
+      "title": "Delvewright: 프롬프트로 마인크래프트 RPG 던전 데이터팩 생성 스킬",
+      "category": "skills",
+      "score": 86,
+      "published": "2026-12-31",
+      "buzz": "GitHub 15★ · claude-code-skills 토픽 12/31 갱신",
+      "summary": [
+        "이야기 프롬프트를 받아 퀘스트·NPC가 있는 바닐라 마인크래프트 데이터팩을 만드는 Claude Code 플러그인이다.",
+        "에이전트가 스키마 검증된 캠페인 문서를 쓰고 Rust 컴파일러 delvec이 검증·빌드·자동 테스트를 수행하며, localhost:25565로 서버를 띄운다.",
+        "git, Python 3.11+, Docker(Compose v2)가 필요하고 Minecraft Java 1.21.11 기준이다."
+      ],
+      "why": "마인크래프트 맵·데이터팩을 만드는 독자가 에이전트 워크플로 설계의 좋은 예시로 바로 써볼 수 있다.",
+      "howto": "/plugin marketplace add stellarfeline/delvewright → /plugin install delvewright@delvewright → /delvewright:new-delve <이야기 설명>",
+      "url": "https://github.com/stellarfeline/delvewright",
+      "source": "GitHub"
+    },
+    {
+      "title": "Firecrawl, 에이전트용 웹 접근 스킬·MCP로 다시 급상승",
+      "category": "skills",
+      "score": 82,
+      "published": "2026-12-31",
+      "buzz": "GitHub 227.3k★ · Trending 일일 +1,192★",
+      "summary": [
+        "웹 검색·스크랩·크롤을 에이전트에 제공하는 Firecrawl이 GitHub Trending에 올랐다.",
+        "MCP 서버(firecrawl-mcp)와 스킬(firecrawl/skills), 온보딩용 SKILL.md를 모두 제공한다.",
+        "API 키(FIRECRAWL_API_KEY)가 필요하다."
+      ],
+      "why": "웹앱·툴 개발 중 최신 문서나 참고 사이트를 에이전트가 직접 읽게 하는 데 쓸 수 있다.",
+      "howto": "npx skills add firecrawl/skills 또는 npx -y firecrawl-cli@latest init --all --browser. MCP는 command npx, args -y firecrawl-mcp, env FIRECRAWL_API_KEY 설정 후 에이전트 재시작.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub"
+    },
+    {
+      "title": "coder-eval: Claude Code·Codex 등 에이전트와 스킬을 YAML 과제로 벤치마크",
+      "category": "skills",
+      "score": 80,
+      "published": "2026-12-31",
+      "buzz": "GitHub 171★ · claude-code-skills 토픽 12/31 갱신",
+      "summary": [
+        "UiPath가 공개한 프레임워크로, 샌드박스에서 실제 에이전트를 돌려 YAML 과제의 산출물을 채점한다.",
+        "Claude Code, Codex, Gemini, OpenCode 등 8개 하네스를 agent.type만 바꿔 비교할 수 있고, CI용 GitHub Action과 스위트 작성용 Claude Code 플러그인이 있다.",
+        "Python 3.13+와 uv가 필요하다."
+      ],
+      "why": "직접 만든 스킬·CLAUDE.md가 실제로 효과가 있는지 수치로 검증할 수 있다.",
+      "howto": "uv tool install coder-eval → coder-eval plan tasks/hello_date.yaml → coder-eval run tasks/hello_date.yaml --model claude-haiku-5-5 → coder-eval report runs/latest",
+      "url": "https://github.com/UiPath/coder_eval",
+      "source": "GitHub"
+    },
+    {
+      "title": "skill-checkup: 설치한 SKILL.md의 고장·중복·미사용을 오프라인 점검",
+      "category": "skills",
+      "score": 77,
+      "published": "2026-12-31",
+      "buzz": "GitHub 1★ · claude-code-skills 토픽 12/31 갱신",
+      "summary": [
+        "Claude Code와 Codex에 설치된 스킬이 깨졌는지, 폴더 간 어긋났는지, 서로 경쟁하는지 읽기 전용으로 점검한다.",
+        "안 쓰는 스킬과 스킬이 없는 반복 요청을 찾아 skill-checkup-report.md로 저장한다.",
+        "스타 수가 적은 초기 프로젝트(v0.2.1)이므로 실행 전 코드를 확인할 것."
+      ],
+      "why": "스킬이 늘어 설명이 서로 충돌하거나 컨텍스트만 먹는 문제를 정리하는 데 쓸 수 있다.",
+      "howto": "uvx --from git+https://github.com/majiayu000/skill-checkup@v0.2.1 skill-checkup (Python 3.10+, 의존성 없음)",
+      "url": "https://github.com/majiayu000/skill-checkup",
+      "source": "GitHub"
+    },
+    {
+      "title": "ByteDance deer-flow 2.0: 장시간 리서치·코딩용 SuperAgent 하네스",
+      "category": "tools",
+      "score": 78,
+      "published": "2026-12-31",
+      "buzz": "GitHub 88.2k★ · Trending 일일 +403★",
+      "summary": [
+        "샌드박스·메모리·툴·서브에이전트를 갖춘 오픈소스 에이전트 하네스로, 2.0은 v1과 코드를 공유하지 않는 전면 재작성이다.",
+        "프로젝트, 예약 작업, Slack·Telegram·Discord 등 채널 연동, 에이전트 브라우저 제어, 에이전트 팀 확장을 지원한다.",
+        "Docker 권장이며 Node.js 22+, pnpm, uv, nginx가 필요하다."
+      ],
+      "why": "여러 단계 조사·자동화를 돌리는 개인 에이전트 서버를 직접 구성해 볼 수 있다.",
+      "howto": "git clone https://github.com/bytedance/deer-flow.git && cd deer-flow && make setup → make docker-init && make docker-start → http://localhost:2026",
+      "url": "https://github.com/bytedance/deer-flow",
+      "source": "GitHub"
+    },
+    {
+      "title": "Shannon: 소스코드를 읽고 실제 익스플로잇으로 검증하는 오픈소스 AI 펜테스터",
+      "category": "tools",
+      "score": 70,
+      "published": "2026-12-31",
+      "buzz": "GitHub 56.0k★ · Trending 일일 +178★",
+      "summary": [
+        "소스코드를 분석해 공격 경로를 찾고 실제 익스플로잇으로 증명된 취약점만 보고하는 도구다.",
+        "웹앱·API 대상이며 스테이징·개발 환경에서만 쓰도록 되어 있다. Claude Pro/Max는 claude setup-token, 또는 API 키로 연결한다.",
+        "Docker와 Node.js 22+가 필요하다."
+      ],
+      "why": "웹앱을 배포하기 전에 내 코드의 보안 구멍을 자동으로 점검할 수 있다.",
+      "howto": "npx @keygraph/shannon@latest setup → npx @keygraph/shannon@latest start -u https://your-app.com -r /path/to/your/repo",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "GitHub"
+    }
+  ]
+}
