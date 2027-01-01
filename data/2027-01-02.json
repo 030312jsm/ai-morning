@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-02",
+  "note": "연초 휴일로 공식 발표와 논문 소식이 적고, 날짜를 확인할 수 있었던 GitHub 트렌딩 위주로 6건만 실었다. claude·research·creative 분야는 7일 이내 확인된 새 소식이 없어 생략했다.",
+  "items": [
+    {
+      "title": "NVIDIA SkillEvaluator: 설치한 스킬·플러그인을 점검하는 평가 프레임워크",
+      "category": "skills",
+      "score": 86,
+      "published": "2027-01-01",
+      "buzz": "GitHub 트렌딩 오늘 +153★ · 총 5.8k★",
+      "summary": [
+        "NVIDIA가 공개한 에이전트 스킬·플러그인 품질 검사 프레임워크(Apache-2.0, 실험 단계).",
+        "1단계는 LLM 키 없이 500개 이상의 정적 규칙으로 스키마·보안·하네스 호환성을 검사하고, 2단계는 중복 지침을 찾고, 3단계는 스킬 유무에 따른 실제 에이전트 성과를 비교한다.",
+        "3단계 전체 평가는 별도 모델 키 설정이 필요하고 Python 3.12~3.14가 요구된다."
+      ],
+      "why": "직접 만든 SKILL.md가 실제로 로드되고 도움이 되는지 오프라인으로 확인할 수 있다.",
+      "howto": "`pip install skillevaluator` 후 `skillevaluator quality-check ./my-skill`, 에이전트 스킬로는 `npx skills add NVIDIA/SkillEvaluator`.",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "source": "GitHub"
+    },
+    {
+      "title": "react-bits: 220개+ 애니메이션 React 컴포넌트, shadcn MCP로 Claude Code 연결",
+      "category": "skills",
+      "score": 78,
+      "published": "2027-01-01",
+      "buzz": "GitHub 트렌딩 오늘 +374★ · 총 56.6k★",
+      "summary": [
+        "텍스트 애니메이션·배경·마이크로 인터랙션 등 220개 이상의 무료 React/Next.js 컴포넌트 라이브러리.",
+        "shadcn 레지스트리로 개별 컴포넌트를 설치할 수 있고, shadcn MCP를 Claude Code에 연결해 쓸 수 있다.",
+        "MCP 서버·Agent Kit이 들어간 Pro 티어는 유료이며, 저장소의 스킬 설치 명령은 페이지에 명시돼 있지 않다."
+      ],
+      "why": "웹앱 UI에 모션을 빠르게 넣고 싶을 때 에이전트가 바로 가져다 쓸 수 있다.",
+      "howto": "`npx shadcn@latest add @react-bits/SplitText-TS-TW`, Claude Code 연결은 `npx shadcn@latest mcp init --client claude` (components.json에 @react-bits 레지스트리 추가 필요).",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "source": "GitHub"
+    },
+    {
+      "title": "MiniCPM-o 5.5 오픈소스 공개: 보면서 듣고 말하며 도구를 쓰는 풀듀플렉스 모델",
+      "category": "tools",
+      "score": 74,
+      "published": "2026-12-29",
+      "buzz": "GitHub 28.3k★",
+      "summary": [
+        "OpenBMB가 2026-12-29 MiniCPM-o 5.5를 오픈소스로 공개했다. 라이브 영상·오디오를 처리하면서 동시에 말하고 도구를 호출하는 풀듀플렉스 옴니모달 모델이다.",
+        "README 기준 Omni-StreamingEval 76.6점이며, M4 iPad에서 메모리 42.4→7.58GiB로 줄었다고 한다. vLLM·SGLang-Omni·llama.cpp를 지원한다.",
+        "단독 end-to-end 컴퓨터 사용은 아직 지원하지 않는다."
+      ],
+      "why": "온디바이스 음성·영상 에이전트를 직접 붙여 보고 싶은 개발자에게 좋은 실험 재료다.",
+      "howto": "원문 참고 (github.com/OpenBMB/MiniCPM-o README의 vLLM/llama.cpp 실행 안내).",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "source": "GitHub"
+    },
+    {
+      "title": "huggingface/speech-to-speech: 로컬에서 도는 오픈소스 음성 에이전트",
+      "category": "tools",
+      "score": 72,
+      "published": "2027-01-01",
+      "buzz": "GitHub 트렌딩 오늘 +225★ · 총 14.7k★",
+      "summary": [
+        "Silero VAD, Parakeet TDT(STT), Qwen3.5-4B(LLM), Qwen3-TTS를 엮어 전부 로컬에서 도는 음성 에이전트 파이프라인.",
+        "OpenAI Realtime 프로토콜을 WebSocket·WebRTC로 제공해 Realtime 앱을 로컬 서버로 돌릴 수 있고, 일본어 Irodori-TTS 등 여러 TTS·STT를 지원한다.",
+        "첫 실행 때 모델 다운로드에 몇 분 걸리고 CPython 3.11~3.14가 필요하다."
+      ],
+      "why": "게임 NPC나 데스크톱 툴에 음성 대화를 붙일 때 클라우드 비용 없이 시작할 수 있다.",
+      "howto": "`python3 -m venv .venv && source .venv/bin/activate && pip install speech-to-speech && speech-to-speech local` (스피커 사용 시 `--echo-cancellation`).",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "source": "GitHub"
+    },
+    {
+      "title": "llmfit: 내 PC에서 돌아가는 오픈 LLM을 찾아 주는 CLI·TUI",
+      "category": "tools",
+      "score": 70,
+      "published": "2027-01-01",
+      "buzz": "GitHub 트렌딩 오늘 +37★ · 총 42.4k★",
+      "summary": [
+        "CPU·RAM·GPU·VRAM을 감지해 메모리 적합도·속도·품질·컨텍스트로 모델을 점수화해 추천한다.",
+        "터미널 UI와 CLI를 모두 제공한다."
+      ],
+      "why": "Windows 로컬에서 쓸 모델을 고를 때 시행착오를 줄여 준다.",
+      "howto": "`winget install --exact --id AlexsJones.llmfit` 또는 `brew install AlexsJones/llmfit/llmfit`.",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "source": "GitHub"
+    },
+    {
+      "title": "Hatchet: AI 에이전트·백그라운드 작업용 내구성 워크플로 엔진",
+      "category": "tools",
+      "score": 66,
+      "published": "2027-01-01",
+      "buzz": "GitHub 트렌딩 오늘 +313★ · 총 9.1k★",
+      "summary": [
+        "Postgres 기반으로 큐잉·자동 재시도·모니터링을 제공하는 오케스트레이션 플랫폼. Python·TypeScript·Go·Ruby를 지원한다.",
+        "CLI 설치에는 Docker가 필요하다."
+      ],
+      "why": "웹앱에 장시간 에이전트 작업을 안정적으로 붙일 때 쓸 수 있다.",
+      "howto": "`curl -fsSL https://install.hatchet.run/install.sh | bash` 후 `hatchet server start` (Docker 필요).",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "GitHub"
+    }
+  ]
+}
